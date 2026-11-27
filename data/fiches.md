@@ -1,11 +1,14 @@
 # op5
 ## 1 Fonctionnement
+
+*DQT : dose quotidienne totale d’insuline ; IOB : insuline active ; AIT : durée d’action de l’insuline ; ratio I/G : grammes de glucides par unité.*
+
 | Élément | Description |
 |---|---|
-| Premier Pod | Basal programmé → DQT estimée ; limite initiale conservatrice. |
-| Pods suivants | DQT réelle : basal + bolus, manuel + auto ; ≥48 h de données. |
-| Adaptation | Actualisation au changement de Pod. Contrôleur non requis si liaison Pod-capteur maintenue. |
-| Administration | Prédiction 60 min ; microbolus toutes les 5 min ; pas d’autocorrections distinctes ; réservoir 200 U. |
+| Premier Pod | Le basal programmé sert à estimer la DQT initiale. **Limite automatique initiale prudente.** |
+| Pods suivants | Adaptation à la DQT réellement administrée (basal et bolus, en manuel et en automatique), avec ≥48 h de données. |
+| Adaptation | Le basal adaptatif est actualisé au changement de Pod. Le contrôleur peut être éloigné si le Pod reste connecté au capteur. |
+| Administration | Prédiction à 60 min et microbolus toutes les 5 min. **Pas de bolus de correction automatique distinct.** Réservoir : 200 U. |
 ## 2 Prérequis
 | Élément | Description |
 |---|---|
@@ -16,24 +19,24 @@
 ## 3 Paramètres réglables
 | Paramètre | Valeurs et rôle |
 |---|---|
-| Cible | 1,10–1,50 g/L ; pas 0,10 ; 8 segments. Algorithme + bolus. |
+| Cible | 1,10–1,50 g/L ; pas 0,10 ; 8 segments. Agit sur l’algorithme et le calculateur de bolus. |
 | Seuil correction | Cible à 2,00 g/L ; pas 0,01 ; 8 segments. Bolus. |
 | Ratio I/G | 1–150 g/U ; pas 0,1 ; 8 segments. Bolus. |
 | Sensibilité | 0,01–4 g/L/U ; pas 0,01 ; 8 segments. Bolus. |
 | Durée action | 2–6 h ; pas 30 min. IOB des bolus. |
 | Correction inverse | Activée / désactivée. Bolus repas. |
 | Glucose min. calcul | 0,50–0,70 g/L ; pas 0,01. Sécurité bolus. |
-| Basal programmé | Pas 0,05 U/h ; 24 segments ; 12 programmes. Manuel, initialisation, limité. |
+| Basal programmé | Pas 0,05 U/h ; 24 segments ; 12 programmes. Mode manuel, initialisation et mode limité. |
 | Basal maximal | 0,05–30 U/h ; pas 0,05. Manuel. |
 | Bolus maximal | Jusqu’à 30 U. Bolus utilisateur. |
 
-Cible = principal levier direct après initialisation. Effets indirects des bolus via la DQT possibles.
+**La cible est le principal levier direct après initialisation.** Les bolus peuvent influencer indirectement l’adaptation via la DQT.
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
-| IOB | Bolus antérieurs + composante basale calculée. Durée programmable : IOB bolus, pas le modèle SmartAdjust. |
-| Plafond auto | Individualisé selon DQT récente ; actualisé au changement de Pod. Non réglable par le basal maximal. |
-| Injection externe | Non connue du système. |
+| IOB | L’IOB inclut les bolus antérieurs et une composante basale calculée. La durée programmable agit sur l’IOB des bolus, pas sur le modèle SmartAdjust. |
+| Plafond auto | Plafond individualisé selon la DQT récente, actualisé au changement de Pod. **Le basal maximal programmé ne règle pas ce plafond.** |
+| Injection externe | Une injection externe n’est pas prise en compte par le système. |
 ## 5 Actions en automatique
 | Élément | Description |
 |---|---|
@@ -41,7 +44,7 @@ Cible = principal levier direct après initialisation. Effets indirects des bolu
 | Bolus | Correction hors repas via SmartBolus ; dose manuelle possible. Bolus prolongé : manuel uniquement (30 min–8 h). |
 | Autres actions | Cibles horaires : 8 segments. Passage manuel possible. Pas de basal temporaire, suspension manuelle ou mode Sommeil en auto. |
 | Correction inverse | Réduit bolus repas sous cible ; désactivation n’empêche pas réduction liée à tendance descendante. |
-| Bolus sans glucides | Contribuent à DQT ; effet propre de non-déclaration sur apprentissage non démontré. |
+| Bolus sans glucides | Les bolus sans déclaration de glucides contribuent à la DQT. Un effet propre de la non-déclaration sur l’apprentissage n’est pas démontré. |
 ## 6 Modes dégradés
 | Élément | Description |
 |---|---|
@@ -53,52 +56,55 @@ Cible = principal levier direct après initialisation. Effets indirects des bolu
 ## 7 Optimisation clinique
 | Situation | Levier conditionnel |
 |---|---|
-| Hyper nocturne | Cible ↓ ; vérifier bolus tardif, plafond, DQT. |
-| Hyper prandiale | Ratio ↓ ; timing, glucides, correction inverse. |
-| Hypo nocturne | Cible ↑ si excès auto ; activité, IOB, bolus tardifs. |
-| Hypo prandiale | Ratio ↑ ; glucides, cumul. |
-| Corrections insuffisantes | Sensibilité ↓ si confirmé ; IOB, perfusion. |
-| Hypo après correction | Sensibilité ↑ ; revoir durée, IOB, cumul. |
+| Hyperglycémie nocturne | Abaisser la cible ; vérifier bolus tardif, plafond, DQT. |
+| Hyperglycémie prandiale | Diminuer le ratio (g/U) ; moment du bolus, glucides, correction inverse. |
+| Hypoglycémie nocturne | Relever la cible si excès auto ; activité, IOB, bolus tardifs. |
+| Hypoglycémie prandiale | Augmenter le ratio (g/U) ; glucides, cumul. |
+| Corrections insuffisantes | Diminuer le facteur de correction si confirmé ; IOB, perfusion. |
+| Hypoglycémie après correction | Augmenter le facteur de correction ; revoir durée, IOB, cumul. |
 | Plafond fréquent | Perfusion, DQT, besoins ; ne pas augmenter basal maximal. |
 | Activité | Si baisse attendue : Activité 1–2 h avant ; IOB, repas. |
 | Mode limité fréquent | Position Pod/capteur, connectivité. |
 # 780g
 ## 1 Algorithme
+
+*DQT : dose quotidienne totale d’insuline ; IOB : insuline active ; AIT : durée d’action de l’insuline ; ratio I/G : grammes de glucides par unité.*
+
 | Élément | Description |
 |---|---|
-| Modulation | Toutes les 5 min ; autocorrections distinctes jusqu’à toutes les 5 min. |
-| Adaptation | Historique des doses réelles ; sensibilité interne. Horizon prédictif non établi. |
+| Modulation | Modulation toutes les 5 min. Des bolus de correction distincts peuvent être administrés toutes les 5 min. |
+| Adaptation | Adaptation à partir des doses réellement administrées et d’une sensibilité interne. Horizon prédictif non établi. |
 | Cibles | Auto basal : 1,00 / 1,10 / 1,20 g/L. Correction : 1,20 g/L fixe. |
 ## 2 Prérequis
 | Élément | Description |
 |---|---|
-| Initialisation | 48 h à compter du premier minuit après début d’administration. Capteur non requis pour cette collecte. |
+| Initialisation | Collecte des doses pendant 48 h à partir du premier minuit suivant le début de l’administration. Capteur non requis pour cette collecte. |
 | Configuration | Basal manuel, ratio, durée active, cible SmartGuard ; régler aussi le secours manuel. |
 | Activation | Données capteur, nouvelle glycémie si requise, aucun bolus/basal temporaire en cours ; liste SmartGuard satisfaite. |
 | DQT | 8–250 U/j ; historique réel, pas de saisie du poids ou de DQT. |
 ## 3 Paramètres réglables
 | Paramètre | Valeurs et rôle |
 |---|---|
-| Cible SmartGuard | 1,00 / 1,10 / 1,20 g/L ; Auto basal. |
-| Durée active (AIT) | 2–8 h, pas 15 min ; défaut 4 h ; corrections. Initialement 2–3 h selon fabricant. |
-| Ratio | 1–200 g/U ; 8 segments ; bolus repas. |
+| Cible SmartGuard | 1,00 / 1,10 / 1,20 g/L ; agit sur l’Auto basal. |
+| Durée active (AIT) | 2–8 h, pas 15 min ; défaut 4 h ; calcul des corrections. Initialement 2–3 h selon fabricant. |
+| Ratio | 1–200 g/U ; 8 segments ; calcul du bolus repas. |
 | Autocorrections | Activables ; défaut oui. |
 | Sensibilité | 0,05–4 g/L/U ; manuel seulement. |
-| Cible manuelle | 0,60–2,50 g/L ; manuel. |
+| Cible manuelle | 0,60–2,50 g/L ; mode manuel uniquement. |
 | Basal maximal | 0–35 U/h ; manuel, pas de levier direct en boucle. |
 | Bolus maximal | 0–25 U ; bolus utilisateur. |
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
-| Insuline active | Bolus repas et corrections, y compris automatiques ; pas Auto basal. |
-| AIT courte | Peut augmenter les corrections ; effet direct sur Auto basal non établi. |
+| Insuline active | L’insuline active affichée inclut les bolus repas et les corrections, y compris automatiques, mais pas l’Auto basal. |
+| AIT courte | **Une AIT plus courte peut majorer les corrections.** Son effet direct sur l’Auto basal n’est pas établi. |
 | Plafonds | Limites automatiques internes distinctes des limites programmées. |
 ## 5 Actions en boucle
 | Élément | Description |
 |---|---|
 | Objectif temporaire | 1,50 g/L ; 30 min–24 h, pas 30 min ; autocorrections arrêtées. |
-| Correction | Sans glucides si dose proposée ; dose non modifiable directement. |
-| Bolus repas | Safe Meal Bolus : réduction prédictive jusqu’à 0 U si risque hypo sur 4 h. Carré/duo : manuel uniquement. |
+| Correction | Une correction sans déclaration de glucides est possible si SmartGuard propose une dose. Cette dose n’est pas directement modifiable. |
+| Bolus repas | Safe Meal Bolus peut réduire le bolus jusqu’à 0 U si une hypoglycémie est prédite sur 4 h. Bolus carré/duo : mode manuel uniquement. |
 | Sommeil | Pas de mode dédié. |
 ## 6 Modes dégradés
 | Élément | Description |
@@ -109,19 +115,22 @@ Cible = principal levier direct après initialisation. Effets indirects des bolu
 ## 7 Optimisation
 | Situation | Levier conditionnel |
 |---|---|
-| Hyper nocturne | Cible ↓ ; AIT si corrections insuffisantes ; vérifier perfusion. |
-| Repas | Vérifier timing, glucides, IOB et réduction Safe Meal Bolus avant ratio ↓ si sous-dosage ; ↑ si excès. |
-| Hypo correction | AIT ↑ si excès confirmé. |
+| Hyperglycémie nocturne | Abaisser la cible ; AIT si corrections insuffisantes ; vérifier perfusion. |
+| Repas | Vérifier moment du bolus, glucides, IOB et réduction Safe Meal Bolus avant ratio ↓ si sous-dosage ; ↑ si excès. |
+| Hypoglycémie après correction | Allonger l’AIT si excès confirmé. |
 | Effort | Objectif temporaire 1–2 h avant si baisse attendue. |
 ## 8 Safe Meal Bolus
 Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus. Comparer dose théorique et délivrée ; aucune comparaison directe des ratios horaires démontrée. Ne pas utiliser de faux glucides. [FAQ fabricant](https://www.medtronic-diabetes.com/en-IE/help-center/faqs/my-bolus-amount-seems-lower-i-was-expecting-when-using-smartguardtm-feature) ; manuel SG2 pp. 196–201.
 # ciq
 ## 1 Algorithme
+
+*DQT : dose quotidienne totale d’insuline ; IOB : insuline active ; AIT : durée d’action de l’insuline ; ratio I/G : grammes de glucides par unité.*
+
 | Élément | Description |
 |---|---|
-| Modulation | Toutes les 5 min, relative au profil basal actif ; prédiction 30 min. |
-| Autocorrection | 60 % de correction calculée ; cible 1,10 g/L ; max 6 U, au plus 1/h. |
-| Adaptation | DQT réelle utilisée pour les limites ; pas de basal adaptatif type OP5. |
+| Modulation | Le débit est modulé toutes les 5 min à partir du profil basal actif, selon une prédiction à 30 min. |
+| Autocorrection | Bolus automatique : 60 % de la correction calculée, vers 1,10 g/L. Maximum 6 U, au plus une fois par heure. |
+| Adaptation | La DQT réelle intervient dans les limites de délivrance. Pas de basal adaptatif de type Omnipod 5. |
 ## 2 Prérequis
 | Élément | Description |
 |---|---|
@@ -132,19 +141,19 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 ## 3 Paramètres réglables
 | Paramètre | Valeurs et rôle |
 |---|---|
-| Basal | 0 ou 0,1–15 U/h ; référence directe. |
-| Facteur | 0,01–6 g/L/U ; boucle + bolus. |
-| Ratio | 1–300 g/U ; bolus repas. |
+| Basal | 0 ou 0,1–15 U/h ; référence directe de la modulation automatique. |
+| Facteur | 0,01–6 g/L/U ; agit sur la boucle et le calculateur de bolus. |
+| Ratio | 1–300 g/U ; calcul du bolus repas. |
 | Cible profil | 0,70–2,50 g/L ; remplacée par 1,10 en boucle. |
 | Durée action | 2–8 h hors boucle ; 5 h en boucle. |
-| Limite basale | 0,2–15 U/h ; défaut 3 ; manuel. |
-| Bolus max | 1–25 U ; utilisateur. |
+| Limite basale | 0,2–15 U/h ; défaut 3 ; mode manuel uniquement. |
+| Bolus max | 1–25 U ; bolus utilisateur. |
 | Profils | 6 profils, 16 segments chacun. |
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
-| IOB | Bolus + écarts au basal programmé ; durée imposée 5 h. |
-| Plafond | Calcul selon facteur, DQT réelle et IOB ; limite basale manuelle peut être dépassée. |
+| IOB | L’IOB inclut les bolus et les écarts au basal programmé. **Durée d’action imposée : 5 h.** |
+| Plafond | Plafond calculé selon le facteur de correction, la DQT réelle et l’IOB. La limite basale manuelle peut être dépassée. |
 ## 5 Modes et actions
 | Élément | Description |
 |---|---|
@@ -165,18 +174,21 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 ## 7 Optimisation
 | Situation | Levier conditionnel |
 |---|---|
-| Hyper nocturne | Vérifier Sommeil ; basal et facteur selon mécanisme. |
-| Hyper repas | Ratio ↓ si sous-dosage ; timing. |
-| Hypo nocturne | Basal ↓ si excès basal ; facteur ↑ si excès de correction. |
+| Hyperglycémie nocturne | Vérifier Sommeil ; basal et facteur selon mécanisme. |
+| Hyperglycémie postprandiale | Diminuer le ratio (g/U) si sous-dosage ; moment du bolus. |
+| Hypoglycémie nocturne | Diminuer le basal si excès basal ; augmenter le facteur de correction si excès de correction. |
 | Effort | Exercice anticipé ; autocorrections non bloquées. |
 # camaps
 ## 1 Algorithme — mode hybride
+
+*DQT : dose quotidienne totale d’insuline ; IOB : insuline active ; AIT : durée d’action de l’insuline ; ratio I/G : grammes de glucides par unité.*
+
 | Élément | Description |
 |---|---|
-| Modèle | Prédictif individualisé ; durée interne d’action adaptative. |
-| Apprentissage | Glucose, doses, bolus et repas ; poids et DQT initiale. |
+| Modèle | Modèle prédictif individualisé, avec une durée d’action interne adaptative. |
+| Apprentissage | Apprentissage à partir du glucose, des doses, des bolus et des repas. Initialisation à partir du poids et de la DQT. |
 | Fréquence | Horizon et cadence exacts non validés pour cette version. |
-| Corrections | Pas de bolus automatiques distincts. |
+| Corrections | Pas de bolus de correction automatique distinct. |
 ## 2 Prérequis
 | Élément | Description |
 |---|---|
@@ -191,27 +203,27 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 | Poids | Entrée du modèle ; actualiser si changement. |
 | Ratio / facteur | Segments 30 min ; calculateur uniquement. |
 | Cible bolus | 0,80–1,98 g/L ; indépendante. |
-| Glucose min. | 0,50–0,80 g/L ; calculateur. |
-| Suggestion max. | 0,5–30 U, pas 0,5 U ; calculateur. |
-| Durée action | 2–8 h ; IOB des bolus. |
-| Basal pompe | Manuel / secours, pas de référence de modulation. |
+| Glucose min. | 0,50–0,80 g/L ; calculateur de bolus. |
+| Suggestion max. | 0,5–30 U, pas 0,5 U ; calculateur de bolus. |
+| Durée action | 2–8 h ; estimation de l’IOB des bolus. |
+| Basal pompe | Mode manuel et secours ; ne sert pas de référence à la modulation automatique. |
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
-| IOB | Bolus repas/correction ; pas basal automatisé. |
-| Durée | Durée programmable distincte du modèle interne. |
+| IOB | L’IOB du calculateur inclut les bolus repas et correction, pas le basal automatisé. |
+| Durée | La durée d’action programmable est distincte de celle du modèle interne. |
 | Plafond | Individualisé ; formule non publiée. |
 ## 5 Actions en boucle
 | Élément | Description |
 |---|---|
-| Boost | 0–12 h ; réponse renforcée, cible conservée. |
-| Ease-off | 0–24 h ; réponse prudente et cible interne relevée. |
+| Boost | 0–12 h. Renforce la réponse insulinique sans modifier la cible. |
+| Ease-off | 0–24 h. Réduit la réponse insulinique et relève la cible interne. |
 | Effort | Ease-off 60–90 min avant selon fabricant ; anticiper si baisse attendue. |
 ## 5 Repas et corrections
 | Élément | Description |
 |---|---|
-| Repas lent | Ajouter un repas : couverture progressive sur 3–4 h selon glucose ; Auto mode requis. |
-| Resucrage | Déclarer traitement hypo : pas de couverture spécifique. |
+| Repas lent | « Ajouter un repas » : couverture progressive sur 3–4 h selon le glucose, en Auto mode. |
+| Resucrage | Déclarer le resucrage comme traitement de l’hypoglycémie : pas de couverture insulinique spécifique. |
 | Correction | Possible sans glucides ; éviter corrections manuelles de routine et cumul. |
 | Attention | Ne pas déclarer deux fois les mêmes glucides. |
 ## 6 Modes dégradés
@@ -219,13 +231,13 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 |---|---|
 | Auto en attente | Capteur indisponible, liaison pompe perdue, suspension ou Bluetooth désactivé. |
 | Secours | Retour au basal programmé dans environ 30 min. |
-| Reprise | Automatique si cause résolue et Auto mode toujours demandé. |
+| Reprise | Reprise automatique lorsque la cause est résolue et que l’Auto mode reste demandé. |
 ## 7 Optimisation
 | Situation | Levier conditionnel |
 |---|---|
-| Hyper nocturne | Cible ↓ si indiqué ; vérifier poids, perfusion, temps Auto. |
-| Repas | Ratio ↓ si sous-dosage ; timing ; repas lent si pertinent. |
-| Hypo correction | Revoir facteur, durée et cible bolus. |
+| Hyperglycémie nocturne | Abaisser la cible si indiqué ; vérifier poids, perfusion, temps Auto. |
+| Repas | Diminuer le ratio (g/U) si sous-dosage ; moment du bolus ; repas lent si pertinent. |
+| Hypoglycémie après correction | Revoir facteur, durée et cible bolus. |
 | Besoins variables | Boost / Ease-off ; réexaminer cible si usage répété. |
 ## 8 CamAPS Liberty — boucle complète
 | Élément | Description |
@@ -252,9 +264,9 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 | Sensibilité | Bolus | Manuel | Boucle + bolus | Bolus |
 | Modes spécifiques | Activité 1,50 g/L ; 1–24 h | Objectif temporaire 1,50 g/L ; 30 min–24 h ; sans autocorrections | Exercice 1,40–1,60 ; Sommeil 1,125–1,20 sans autocorrection | Boost 0–12 h ; Ease-off 0–24 h ; repas lent |
 | Modes dégradés | Mode limité après 20 min sans capteur | Basal de sécurité jusqu’à 4 h | Après 20 min : basal profil max 3 U/h | Basal de secours dans environ 30 min |
-| Hyper nocturne | Cible | Cible | Basal / facteur selon cause | Cible |
-| Hyper repas | Ratio ↓ si sous-dosage ; timing | Vérifier Safe Meal Bolus avant ratio ↓ ; timing | Ratio ↓ si sous-dosage ; timing | Ratio ↓ si sous-dosage ; timing |
-| Hypo après correction | Facteur ↑ si excès confirmé | AIT ↑ | Facteur ↑ si excès confirmé | Facteur ↑ si excès confirmé |
+| Hyperglycémie nocturne | Cible | Cible | Basal / facteur selon cause | Cible |
+| Hyperglycémie postprandiale | Diminuer le ratio (g/U) si sous-dosage ; moment du bolus | Vérifier Safe Meal Bolus avant ratio ↓ ; moment du bolus | Diminuer le ratio (g/U) si sous-dosage ; moment du bolus | Diminuer le ratio (g/U) si sous-dosage ; moment du bolus |
+| Hypoglycémie après correction | Facteur ↑ si excès confirmé | Allonger l’AIT | Facteur ↑ si excès confirmé | Facteur ↑ si excès confirmé |
 ## Paramètres réglables et rôle en boucle
 | Paramètre | Omnipod 5 | MiniMed 780G | Control-IQ 7.7 | CamAPS FX |
 |---|---|---|---|---|
@@ -279,32 +291,35 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 | Ratio / durée | Calculateur | Calculateur si bolus utilisateur |
 | Sensibilité | Calculateur | Calculateur si bolus utilisateur |
 | Basal programmé | Manuel / secours | Manuel / secours |
-| Optimisation prandiale | Ratio et timing si sous-dosage | Analyser cible, repas et délivrance ; discuter retour hybride ou bolus ponctuel (à reconfirmer) |
+| Optimisation prandiale | Ratio et moment du bolus si sous-dosage | Analyser cible, repas et délivrance ; discuter retour hybride ou bolus ponctuel (à reconfirmer) |
 | Restrictions Liberty | — | Non recommandé avant 13 ans ni pendant la grossesse ; disponibilité française à confirmer |
 | Auto mode OFF | Bolus habituels | Bolus habituels |
 
 Manuel RevAU pp. 68–69 ; disponibilité française à confirmer.
 # liberty
 ## 1 Principe et activation
+
+*DQT : dose quotidienne totale d’insuline ; IOB : insuline active ; AIT : durée d’action de l’insuline ; ratio I/G : grammes de glucides par unité.*
+
 **Fully closed-loop · DT1 ≥ 13 ans**
 
-Auto mode + Liberty : repas et collations sans comptage ni bolus obligatoire. Usage permanent ou ponctuel.
+En Auto mode Liberty, **aucun comptage ni bolus obligatoire pour les repas et collations**. Usage permanent ou ponctuel.
 
 **Réglages → CamAPS Liberty** : activer, confirmer ; vidéo à la première utilisation. Badge et périodes violets dans l'application fabricant (distincts du rose corail de ce référentiel). Aucun réglage supplémentaire.
 
 **Auto mode OFF : reprendre les bolus repas. Non recommandé avant 13 ans, pendant la grossesse ou en cas de projet de grossesse (fiche source).** Disponibilité française à confirmer.
 ## 2 Algorithme adaptatif
-Glucose CGM + insuline administrée + besoins appris et variations horaires. Réponse accélérée aux fluctuations rapides ; limites de sécurité maintenues (documentation secondaire à reconfirmer).
+Le modèle utilise le glucose du capteur, l’insuline administrée et les besoins appris, avec leurs variations horaires. Réponse accélérée aux fluctuations rapides ; limites de sécurité maintenues (documentation secondaire à reconfirmer).
 
 **Apprentissage initial potentiellement prudent : prévoir une période d'optimisation.**
 
-Non publié : seuil de détection des repas, estimation des glucides ou bolus prandial automatique distinct.
+Non documentés publiquement : seuil de détection des repas, estimation des glucides et existence d’un bolus prandial automatique distinct.
 ## 3 Repas : hybride vs Liberty
 | Hybride | Liberty |
 |---|---|
 | Repas → comptage → bolus → automatisation | Repas → réponse automatique |
 
-Repas habituel : aucune annonce systématique. Gros repas : bolus préprandial ponctuel individualisé si réponse insuffisante et reproductible (à reconfirmer selon version).
+Pas d’annonce systématique des repas. Si un gros repas entraîne des excursions répétées, discuter un bolus préprandial ponctuel individualisé (à reconfirmer selon version).
 
 **Éviter les corrections tardives empiriques : risque de cumul insulinique.**
 ## 4 Réglages et fonctions
@@ -325,7 +340,7 @@ Ease-off : diminution de l'insuline et hausse de la cible ; 60–90 min avant ac
 
 Boost : augmentation de l'insuline et de la réactivité. Schémas qualitatifs ; disponibilité Liberty à reconfirmer.
 ## 6 Hyperglycémie et sécurité
-Boost : besoins transitoirement augmentés (maladie, stress, hormones, corticoïdes).
+Boost : à envisager lors d’une hausse transitoire des besoins (maladie, stress, hormones, corticoïdes), si disponible.
 
 Hyperglycémie persistante : glycémie capillaire, cétones, canule, perfusion et insuline. Remplacer le dispositif suspect ; correction par injection si indiquée.
 
