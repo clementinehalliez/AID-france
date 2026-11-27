@@ -1,0 +1,34 @@
+# Veille et mises à jour AID
+Version 0.4 — 27/11/2026 — registre initial partiel.
+Périmètre : Omnipod 5, éditions françaises S1 et S2 définies dans 01_SMARTADJUST.md ; version logicielle exacte non établie.
+
+| Date | Système | Ancienne information | Nouvelle information | Justification et sources | Fichiers concernés |
+|---|---|---|---|---|---|
+| 27/11/2026 | SmartAdjust | Absence de réglage direct par durée d’action | Absence d’effet direct ; influence indirecte potentielle via IQT | [FABRICANT] Guide français récent pp. 271, 375, 379 (PDF 280, 384, 388) ; guide août 2024 p. 229 (PDF 238). [DEDUCTION] Effet individuel conditionnel, non quantifié. | 01_SMARTADJUST.md v1.1 ; à reporter dans 00_REFERENTIEL_COMPARATIF_AID.md et 05_OPTIMISATION_CLINIQUE.md lors de leur création |
+
+| 27/11/2026 | SmartGuard | Aucun référentiel individuel | Création v1.0 provisoire ; distinction AIT/corrections, basal manuel et limites internes, apprentissage historique | SG1–SG9, voir registre dans 02_SMARTGUARD.md | 02_SMARTGUARD.md ; futur comparatif et optimisation |
+
+Statut : référentiels partiels, vérification ciblée ; registre non exhaustif.
+
+| 27/11/2026 | Control-IQ | Aucun référentiel individuel | Création v1.0 provisoire pour 7.7 ; identification du manuel 7.8.1 et arrêté français du 28/09/2026 | CIQ1–CIQ4, voir 03_CONTROL_IQ.md | 03_CONTROL_IQ.md ; futur comparatif et optimisation |
+
+| 27/11/2026 | CamAPS FX | Aucun référentiel individuel | Création v1.0 provisoire, manuel RevAU 06/07/2026 ; durée interne adaptative, cible, modes et repas ; Liberty non validé pour disponibilité française | C1–C5, voir 04_CAMAPS_FX.md | 04_CAMAPS_FX.md |
+
+## Version 0.5 — 27/11/2026
+Création de `00_REFERENTIEL_COMPARATIF_AID.md` v1.0 provisoire : synthèse des quatre fiches, contrôles textuels ciblés des sources primaires et du consensus EASD/ISPAD ; distinction des plafonds matériels et algorithmiques CamAPS. Pas de nouvel audit exhaustif ni de nouvelle recherche web. Optimisation clinique détaillée à construire.
+
+## Version 0.6 — 27/11/2026
+Création de `05_OPTIMISATION_CLINIQUE.md` v1.0 provisoire : 16 situations, sécurité, matrice des leviers, réévaluation. Lecture ciblée des consensus Phillip 2023, Moser 2025, SFD 2024 et référentiels 00–04 ; pas de nouvel audit intégral des manuels ni de recherche web nouvelle. Les propositions cliniques conditionnelles sont distinguées des recommandations publiées. Les protocoles de cétose, grossesse, pédiatrie et périopératoire restent à développer.
+
+## Version 0.7 — 27/11/2026
+SmartGuard / MiniMed 780G : ajout du **Safe Meal Bolus** (réduction prédictive des bolus repas, horizon de 4 h décrit par Medtronic), distinction entre limitation d’une dose calculée et hypothétique comparaison des ratios horaires. **Ancienne information :** ajustement de sécurité des bolus mentionné sans nom ni implication détaillée. **Nouvelle information :** mécanisme, implications cliniques et incertitude sur une éventuelle comparaison des ratios. Sources : manuel Simplera Sync pp.196–201 et [FAQ fabricant](https://www.medtronic-diabetes.com/en-IE/help-center/faqs/my-bolus-amount-seems-lower-i-was-expecting-when-using-smartguardtm-feature) ; résumé ADA 2025 mentionné comme donnée secondaire à revérifier. Fichiers effectivement modifiés : `REFERENTIEL_AID_FRANCE.md`, `05_OPTIMISATION_CLINIQUE.md`, `06_VEILLE_ET_MISES_A_JOUR.md`.
+
+
+## Version 0.8 — 27/11/2026 — CamAPS Liberty
+**Ancienne information :** Liberty mentionné dans RevAU mais exclu du comparatif et de l'optimisation, disponibilité française non validée.
+
+**Nouvelle information :** description technique distincte et complément d'optimisation clinique. Manuel français RevAU pp. 68–69 relu directement : boucle complète sans bolus repas nécessaires en Auto mode, absence d'effet si Auto mode OFF, activation et indicateurs violets, restrictions avant 13 ans et grossesse, disponibilité dépendante du pays et de la pompe. Réglages communs et stratégies cliniques distingués des mécanismes spécifiques non publiés.
+
+**Sources :** C1 RevAU 06/07/2026 pp. 68–69 ; documentation dédiée identifiée dans référentiel partie 5 § 13 (non relue intégralement ici : accès web CamDiab limité au JavaScript, page mylife non récupérée). Données observationnelles 2026 rapportées lors de la fiche 06, communication originale non vérifiée. Statut français commercial/réglementaire et remboursement non confirmés ; ne pas déduire du lancement européen.
+
+**Fichiers révisés dans les copies livrées :** REFERENTIEL_AID_FRANCE.md (complément comparatif et partie 5 § 13), 05_OPTIMISATION_CLINIQUE.md (OPT-17), 06_VEILLE_ET_MISES_A_JOUR.md (présente entrée). Autres systèmes conservés sans nouvel audit. Remplacement des pièces jointes du projet à effectuer si non disponible automatiquement.

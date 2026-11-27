@@ -11,7 +11,7 @@ for key,name,body in zip(keys+['optimisation','veille'],names+['Optimisation cli
     for i,(title,content) in enumerate([('Périmètre et version',chunks[0])]+[(chunks[j+1],chunks[j+2]) for j in range(1,len(chunks),3)]):
         sections.append(dict(id=f'{key}-{i}',title=title,html=md(content),text=content))
     pages.append(dict(id=key,name=name,sections=sections))
-(root/'data/index.json').write_text(json.dumps(pages,ensure_ascii=False))
+pages.append(dict(id='liberty',name='CamAPS FX · Liberty',sections=[]))
 # Fiches synthétiques transcrites des PNG ; référentiels conservés séparément.
 for key,body in re.findall(r'^# (\w+)\n(.*?)(?=^# \w+\n|\Z)',(root/'data/fiches.md').read_text(),re.M|re.S):
     p=next(p for p in pages if p['id']==key)

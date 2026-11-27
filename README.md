@@ -1,4 +1,4 @@
-# AID Référence – France (prototype V1)
+# AID Référence – France (prototype V4)
 
 ## Publication gratuite
 1. Relire les trois Markdown dans `data/` avant toute publication publique. Le corpus est provisoire ; vérifier les droits et retirer les références internes si nécessaire.
@@ -15,3 +15,9 @@ Modifier les Markdown dans data/ ; le workflow reconstruit index.json automatiqu
 
 ## V2
 Les fiches de consultation sont transcrites des cinq PNG dans `data/fiches.md`, avec une présentation responsive et un comparatif filtrable. Les référentiels détaillés restent séparés : toute correction médicale doit être reportée dans les deux documents concernés. Contenu provisoire, pas de nouvel audit médical. Les schémas graphiques originaux ne sont pas encore reproduits. Exécuter `python build.py` après modification (automatique via GitHub Actions).
+
+## V3
+Corpus actualisé : Safe Meal Bolus, CamAPS Liberty et OPT-17. Fiches rapides actualisées séparément. Les identifiants positionnels peuvent déplacer des favoris existants.
+
+## V4
+Fiche Liberty complète (9 encadrés), rose corail #D46A78, schémas SVG et graphiques préliminaires, recherche et lien depuis CamAPS. Les mentions du violet dans le logiciel fabricant sont conservées. Les comparatifs historiques concernent le mode hybride ; le complément Liberty compare les modes. Les chiffres de congrès ne sont pas validés. La fiche et le référentiel restent à synchroniser lors des corrections.
