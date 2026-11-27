@@ -21,3 +21,9 @@ Corpus actualisé : Safe Meal Bolus, CamAPS Liberty et OPT-17. Fiches rapides ac
 
 ## V4
 Fiche Liberty complète (9 encadrés), rose corail #D46A78, schémas SVG et graphiques préliminaires, recherche et lien depuis CamAPS. Les mentions du violet dans le logiciel fabricant sont conservées. Les comparatifs historiques concernent le mode hybride ; le complément Liberty compare les modes. Les chiffres de congrès ne sont pas validés. La fiche et le référentiel restent à synchroniser lors des corrections.
+
+## V5
+Présentation des référentiels en deux groupes repliés : compléments techniques et sources. Les sections internes restent accessibles par recherche. Les sections Liberty sont déplacées vers sa fiche, avec conservation des identifiants. Les textes techniques sont conservés sans audit médical ni déduplication exhaustive. Les données restent publiques si le dépôt est public. Mise à jour : remplacer app.js, build.py, index.html, sw.js, data/index.json et README.md ; workflow inchangé.
+
+## V6
+Accueil : recherche directe et suggestions. Recherche locale sur tous les passages indexés, extraits surlignés, source et lien profond. Optimisation : 17 situations regroupées, filtre textuel et mode sélectionné ; les paragraphes mixtes restent entiers par sécurité, le filtre ne constitue pas une extraction par système. Liberty masque les situations 11/12 hybrides et les autres modes masquent OPT-17. Aucun changement clinique. Remplacer app.js, style.css, index.html, sw.js et README.md ; workflow inchangé.

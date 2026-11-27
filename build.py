@@ -17,4 +17,27 @@ for key,body in re.findall(r'^# (\w+)\n(.*?)(?=^# \w+\n|\Z)',(root/'data/fiches.
     p=next(p for p in pages if p['id']==key)
     chunks=re.split(r'^## (.+)$',body,flags=re.M)
     p['quick']=[dict(id=f'{key}-fiche-{i}',title=chunks[j],html=md(chunks[j+1]),text=chunks[j+1]) for i,j in enumerate(range(1,len(chunks),2))]
+# Public presentation metadata; original text remains indexed.
+for p in pages:
+    if p['id'] not in keys+['liberty']: continue
+    for s in p['sections']:
+        title=s['title']
+        s['group']='sources' if re.search(r'\bsources\b',title,re.I) else 'internal' if re.search(r'^Périmètre et version$|Historique des modifications|Statut de validation',title,re.I) else 'technical'
+        s['displayTitle']=re.sub(r'^\d+(?:\.\d+)*\.\s*','',title)
+        if s['group']=='sources':
+            clean=re.sub(r'`[^`]+\.(?:pdf|pptx|md)`', '',s['text'],flags=re.I)
+            s['displayHtml']=md(clean)
+cam=next(p for p in pages if p['id']=='camaps')
+lib=next(p for p in pages if p['id']=='liberty')
+start=next(i for i,s in enumerate(cam['sections']) if 'CamAPS Liberty — complément technique' in s['title'])
+lib['sections']=cam['sections'][start+1:]
+cam['sections']=cam['sections'][:start]
+# Preserve original section IDs for existing favorites and deep links.
+for s in lib['sections']:
+    s['group']='sources' if s['title']=='Sources et statut' else 'technical'
+# The Liberty bibliography references C1; include the corresponding source explicitly.
+base=next(s for s in cam['sections'] if s['group']=='sources')
+line=next(l for l in base['text'].splitlines() if l.startswith('- C1 :'))
+ls=next(s for s in lib['sections'] if s['group']=='sources')
+ls['displayHtml']=md(re.sub(r'`[^`]+\.(?:pdf|pptx|md)`','',line+'\n'+ls['text'],flags=re.I))
 (root/'data/index.json').write_text(json.dumps(pages,ensure_ascii=False))
