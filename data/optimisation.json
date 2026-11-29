@@ -9,9 +9,9 @@
         "Abaisser la cible nocturne si possible.",
         "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
         "Ne pas intensifier en présence d’hypoglycémies concomitantes.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique."
       ],
-      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 2,
@@ -22,9 +22,9 @@
         "Abaisser la cible nocturne si possible.",
         "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
         "Évaluer aussi le risque hypoglycémique diurne.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies."
       ],
-      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 3,
@@ -33,11 +33,11 @@
         "Bolus tardif, glucides sous-estimés ou dose prandiale insuffisante.",
         "Comparer glucides, dose proposée, dose délivrée et tendance avant repas.",
         "Si sous-dosage reproductible, diminuer g/U ; vérifier correction inverse.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires."
       ],
-      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 4,
@@ -45,12 +45,12 @@
       "fields": [
         "Repas gras/protéiné, absorption retardée, sous-estimation ou défaut de perfusion.",
         "Examiner la courbe tardive et l’insuline déjà administrée.",
-        "Ne pas extrapoler le bolus prolongé manuel au mode automatique.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "Analyser la couverture initiale du repas et individualiser la stratégie prandiale ; le bolus prolongé n’est disponible qu’en mode manuel.",
+        "",
         "Éviter un supplément tardif empirique : risque de cumul.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires."
       ],
-      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 5,
@@ -58,12 +58,12 @@
       "fields": [
         "Défaut de perfusion, insuline altérée ou besoins accrus.",
         "Confirmer au lecteur, mesurer les cétones, vérifier la canule et la réponse aux corrections.",
-        "Traiter le défaut de perfusion avant tout réglage.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
-        "Remplacer le dispositif suspect ; injection selon protocole individuel. Évaluation urgente si signes de cétose importante ou altération clinique. Ne pas attendre l’algorithme.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Traiter en priorité le défaut de perfusion suspecté : remplacer le dispositif et corriger par injection selon le protocole individuel.",
+        "Ne pas attendre une adaptation algorithmique.",
+        "Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.",
+        "Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation."
       ],
-      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 6,
@@ -74,9 +74,9 @@
         "Relever la cible nocturne si excès automatisé.",
         "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
         "Priorité à la prévention des hypoglycémies.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes."
       ],
-      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 7,
@@ -85,11 +85,11 @@
         "Ratio trop agressif, repas incomplet, activité ou cumul insulinique.",
         "Comparer dose, glucides réellement consommés et délivrance automatique.",
         "Augmenter g/U si excès prandial démontré.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires."
       ],
-      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 8,
@@ -98,11 +98,11 @@
         "Correction excessive ou cumul avec insuline automatique ou injection externe.",
         "Identifier correction utilisateur ou automatique et IOB affichée.",
         "Revoir sensibilité et durée d’action si correction utilisateur excessive.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Ne pas assimiler IOB et insuline réellement active après injection externe.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive."
       ],
-      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 9,
@@ -111,11 +111,11 @@
         "Effort avec baisse attendue du glucose et insuline prandiale active.",
         "Examiner type, horaire, durée et IOB avant effort.",
         "Activer Activité (1,50 g/L) 1–2 h avant si baisse attendue.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées."
       ],
-      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 10,
@@ -124,11 +124,11 @@
         "Alternance hypo, resucrage, hyper et corrections ; repas irréguliers ou interruptions.",
         "Prioriser TBR puis identifier le mécanisme dominant.",
         "Corriger le mécanisme dominant avant de modifier plusieurs paramètres.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer CV, TIR, TBR et fréquence du mécanisme dominant."
       ],
-      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 11,
@@ -137,11 +137,11 @@
         "Bolus saisi sans glucides déclarés.",
         "Comparer dose saisie, dose calculée, timing et IOB.",
         "L’effet propre de l’absence de glucides sur l’apprentissage n’est pas établi. Favoriser annonce correcte et calculateur.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Ne pas saisir de faux glucides pour forcer une correction.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer doses réellement administrées, excursions et recours au calculateur."
       ],
-      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 12,
@@ -149,12 +149,12 @@
       "fields": [
         "Bolus oublié ou retardé avec délivrance automatique déjà augmentée.",
         "Vérifier délai depuis repas, tendance et IOB.",
-        "Envisager une dose réduite selon délai, tendance et IOB ; au-delà de 60 min, consensus P privilégie la correction recommandée par le système. Individualiser.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "Selon le consensus international, envisager un demi-bolus à 30–60 min du repas ; au-delà, envisager la correction proposée par le système. Individualiser selon tendance et insuline active.",
+        "Ne pas appliquer automatiquement une dose complète tardive.",
         "Ne pas administrer rétroactivement un bolus complet sans analyse.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul."
       ],
-      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 13,
@@ -163,11 +163,11 @@
         "Corrections rapprochées, ratio insuffisant ou défaut de perfusion.",
         "Examiner fréquence, intervalle, IOB et injections externes.",
         "Revoir sensibilité et durée d’action si correction utilisateur excessive.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Éviter cumul et faux glucides.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires."
       ],
-      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 14,
@@ -178,9 +178,9 @@
         "Revoir la cible si indiqué, après vérification de la perfusion.",
         "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
         "Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins."
       ],
-      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 15,
@@ -191,9 +191,9 @@
         "Adaptation à chaque changement de Pod ; examiner DQT.",
         "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
         "Ne pas réinitialiser sans indication fabricant et plan sécurisé.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel."
       ],
-      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 16,
@@ -202,11 +202,11 @@
         "Perte de signal, alarmes, limites ou problème matériel.",
         "Identifier motif exact et durée ; vérifier matériel et basal de secours.",
         "Suivre la procédure du manuel de la version et vérifier les réglages de secours.",
-        "Basal programmé après initialisation et basal maximal : pas de levier direct du basal automatique.",
+        "",
         "Ne pas intensifier les réglages pour résoudre une perte de connectivité.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence, durée et motifs des interruptions après résolution de la cause."
       ],
-      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     }
   ],
   "780g": [
@@ -219,9 +219,9 @@
         "Abaisser la cible ; raccourcir AIT uniquement si corrections insuffisantes.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Ne pas intensifier en présence d’hypoglycémies concomitantes.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique."
       ],
-      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 2,
@@ -232,9 +232,9 @@
         "Abaisser la cible ; raccourcir AIT uniquement si corrections insuffisantes.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Évaluer aussi le risque hypoglycémique diurne.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies."
       ],
-      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 3,
@@ -245,9 +245,9 @@
         "Si sous-dosage reproductible, diminuer g/U après analyse du Safe Meal Bolus : réduction prédictive possible jusqu’à 0 U.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires."
       ],
-      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 4,
@@ -255,12 +255,12 @@
       "fields": [
         "Repas gras/protéiné, absorption retardée, sous-estimation ou défaut de perfusion.",
         "Examiner la courbe tardive et l’insuline déjà administrée.",
-        "Ne pas extrapoler le bolus prolongé manuel au mode automatique.",
+        "Analyser la couverture initiale du repas et individualiser la stratégie prandiale ; les bolus carré et duo ne sont pas disponibles en SmartGuard.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Éviter un supplément tardif empirique : risque de cumul.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires."
       ],
-      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 5,
@@ -268,12 +268,12 @@
       "fields": [
         "Défaut de perfusion, insuline altérée ou besoins accrus.",
         "Confirmer au lecteur, mesurer les cétones, vérifier la canule et la réponse aux corrections.",
-        "Traiter le défaut de perfusion avant tout réglage.",
-        "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
-        "Remplacer le dispositif suspect ; injection selon protocole individuel. Évaluation urgente si signes de cétose importante ou altération clinique. Ne pas attendre l’algorithme.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Traiter en priorité le défaut de perfusion suspecté : remplacer le dispositif et corriger par injection selon le protocole individuel.",
+        "Ne pas attendre une adaptation algorithmique.",
+        "Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.",
+        "Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation."
       ],
-      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 6,
@@ -284,9 +284,9 @@
         "Relever la cible ; allonger AIT si corrections responsables.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Priorité à la prévention des hypoglycémies.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes."
       ],
-      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 7,
@@ -297,9 +297,9 @@
         "Augmenter g/U si excès prandial démontré.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires."
       ],
-      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 8,
@@ -310,9 +310,9 @@
         "Allonger AIT si excès de corrections établi.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Ne pas assimiler IOB et insuline réellement active après injection externe.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive."
       ],
-      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 9,
@@ -323,9 +323,9 @@
         "Objectif temporaire 1,50 g/L 1–2 h avant ; autocorrections désactivées.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées."
       ],
-      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 10,
@@ -334,24 +334,24 @@
         "Alternance hypo, resucrage, hyper et corrections ; repas irréguliers ou interruptions.",
         "Prioriser TBR puis identifier le mécanisme dominant.",
         "Corriger le mécanisme dominant avant de modifier plusieurs paramètres.",
-        "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
+        "",
         "Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer CV, TIR, TBR et fréquence du mécanisme dominant."
       ],
-      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 11,
-      "title": "Bolus manuels sans déclaration de glucides",
+      "title": "Corrections hors repas sans déclaration de glucides",
       "fields": [
-        "Bolus saisi sans glucides déclarés.",
-        "Comparer dose saisie, dose calculée, timing et IOB.",
-        "L’effet propre sur Auto basal n’est pas établi. Favoriser annonce correcte et calculateur.",
-        "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
-        "Ne pas saisir de faux glucides pour forcer une correction.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Hyperglycémie hors repas ou besoin de correction.",
+        "Vérifier glucose, tendance, IOB et correction proposée par SmartGuard.",
+        "Utiliser la correction proposée sans déclarer de glucides fictifs.",
+        "La dose proposée en SmartGuard n’est pas un bolus librement choisi.",
+        "Éviter le cumul de corrections ; vérifier la perfusion si hyperglycémie persistante.",
+        "Comparer doses réellement administrées, excursions et recours au calculateur."
       ],
-      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 12,
@@ -359,12 +359,12 @@
       "fields": [
         "Bolus oublié ou retardé avec délivrance automatique déjà augmentée.",
         "Vérifier délai depuis repas, tendance et IOB.",
-        "Envisager une dose réduite selon délai, tendance et IOB ; au-delà de 60 min, consensus P privilégie la correction recommandée par le système. Individualiser.",
-        "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
+        "Selon le consensus international, envisager un demi-bolus à 30–60 min du repas ; au-delà, envisager la correction proposée par le système. Individualiser selon tendance et insuline active.",
+        "Ne pas appliquer automatiquement une dose complète tardive.",
         "Ne pas administrer rétroactivement un bolus complet sans analyse.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul."
       ],
-      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 13,
@@ -375,9 +375,9 @@
         "Allonger AIT si excès de corrections établi.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Éviter cumul et faux glucides.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires."
       ],
-      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 14,
@@ -388,9 +388,9 @@
         "Revoir cible et AIT si corrections insuffisantes, après vérification de la perfusion.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins."
       ],
-      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 15,
@@ -401,9 +401,9 @@
         "Examiner historique insulinique.",
         "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
         "Ne pas réinitialiser sans indication fabricant et plan sécurisé.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel."
       ],
-      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 16,
@@ -412,11 +412,11 @@
         "Perte de signal, alarmes, limites ou problème matériel.",
         "Identifier motif exact et durée ; vérifier matériel et basal de secours.",
         "Suivre la procédure du manuel de la version et vérifier les réglages de secours.",
-        "Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.",
+        "",
         "Ne pas intensifier les réglages pour résoudre une perte de connectivité.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence, durée et motifs des interruptions après résolution de la cause."
       ],
-      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     }
   ],
   "ciq": [
@@ -429,9 +429,9 @@
         "Revoir basal du segment et facteur de correction ; vérifier mode Sommeil (sans autocorrection).",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Ne pas intensifier en présence d’hypoglycémies concomitantes.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique."
       ],
-      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 2,
@@ -442,9 +442,9 @@
         "Revoir basal du segment et facteur de correction ; vérifier mode Sommeil (sans autocorrection).",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Évaluer aussi le risque hypoglycémique diurne.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies."
       ],
-      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 3,
@@ -455,9 +455,9 @@
         "Si sous-dosage reproductible, diminuer g/U.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires."
       ],
-      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 4,
@@ -468,9 +468,9 @@
         "Bolus prolongé possible en boucle 7.7 (maximum 2 h), si approprié.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Éviter un supplément tardif empirique : risque de cumul.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires."
       ],
-      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 5,
@@ -478,12 +478,12 @@
       "fields": [
         "Défaut de perfusion, insuline altérée ou besoins accrus.",
         "Confirmer au lecteur, mesurer les cétones, vérifier la canule et la réponse aux corrections.",
-        "Traiter le défaut de perfusion avant tout réglage.",
-        "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
-        "Remplacer le dispositif suspect ; injection selon protocole individuel. Évaluation urgente si signes de cétose importante ou altération clinique. Ne pas attendre l’algorithme.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Traiter en priorité le défaut de perfusion suspecté : remplacer le dispositif et corriger par injection selon le protocole individuel.",
+        "Ne pas attendre une adaptation algorithmique.",
+        "Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.",
+        "Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation."
       ],
-      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 6,
@@ -494,9 +494,9 @@
         "Réduire basal du segment si excès basal ; rendre le facteur moins agressif si corrections en cause.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Priorité à la prévention des hypoglycémies.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes."
       ],
-      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 7,
@@ -507,9 +507,9 @@
         "Augmenter g/U si excès prandial démontré.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires."
       ],
-      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 8,
@@ -520,9 +520,9 @@
         "Rendre le facteur de correction moins agressif si corrections responsables.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Ne pas assimiler IOB et insuline réellement active après injection externe.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive."
       ],
-      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 9,
@@ -533,9 +533,9 @@
         "Mode Exercice 1,40–1,60 g/L 1–2 h avant ; autocorrections possibles.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées."
       ],
-      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 10,
@@ -544,11 +544,11 @@
         "Alternance hypo, resucrage, hyper et corrections ; repas irréguliers ou interruptions.",
         "Prioriser TBR puis identifier le mécanisme dominant.",
         "Corriger le mécanisme dominant avant de modifier plusieurs paramètres.",
-        "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
+        "",
         "Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer CV, TIR, TBR et fréquence du mécanisme dominant."
       ],
-      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 11,
@@ -559,9 +559,9 @@
         "Pas de conclusion sur un effet propre d’apprentissage. Favoriser annonce correcte et calculateur.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Ne pas saisir de faux glucides pour forcer une correction.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer doses réellement administrées, excursions et recours au calculateur."
       ],
-      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 12,
@@ -569,12 +569,12 @@
       "fields": [
         "Bolus oublié ou retardé avec délivrance automatique déjà augmentée.",
         "Vérifier délai depuis repas, tendance et IOB.",
-        "Envisager une dose réduite selon délai, tendance et IOB ; au-delà de 60 min, consensus P privilégie la correction recommandée par le système. Individualiser.",
-        "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
+        "Selon le consensus international, envisager un demi-bolus à 30–60 min du repas ; au-delà, envisager la correction proposée par le système. Individualiser selon tendance et insuline active.",
+        "Ne pas appliquer automatiquement une dose complète tardive.",
         "Ne pas administrer rétroactivement un bolus complet sans analyse.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul."
       ],
-      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 13,
@@ -585,9 +585,9 @@
         "Rendre le facteur de correction moins agressif si corrections responsables.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Éviter cumul et faux glucides.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires."
       ],
-      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 14,
@@ -598,22 +598,22 @@
         "Revoir basal et facteur selon le profil, après vérification de la perfusion.",
         "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
         "Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins."
       ],
-      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 15,
-      "title": "Suspicion d'adaptation inadéquate",
+      "title": "Réponse automatisée insuffisante ou excessive",
       "fields": [
         "Historique insulinique ou besoins modifiés ; interruptions.",
         "Examiner DQT, changements de dispositif, bolus et temps en boucle.",
-        "Examiner DQT et limites adaptées à celle-ci.",
-        "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
+        "Examiner le profil basal, le facteur de correction, la DQT et les limites de délivrance.",
+        "Control-IQ ne remplace pas le profil basal par un basal adaptatif de type Omnipod 5.",
         "Ne pas réinitialiser sans indication fabricant et plan sécurisé.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel."
       ],
-      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 16,
@@ -622,11 +622,11 @@
         "Perte de signal, alarmes, limites ou problème matériel.",
         "Identifier motif exact et durée ; vérifier matériel et basal de secours.",
         "Suivre la procédure du manuel de la version et vérifier les réglages de secours.",
-        "Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.",
+        "",
         "Ne pas intensifier les réglages pour résoudre une perte de connectivité.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence, durée et motifs des interruptions après résolution de la cause."
       ],
-      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     }
   ],
   "camaps": [
@@ -639,9 +639,9 @@
         "Abaisser la cible nocturne si approprié.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Ne pas intensifier en présence d’hypoglycémies concomitantes.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique."
       ],
-      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 2,
@@ -652,9 +652,9 @@
         "Abaisser la cible nocturne si approprié.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Évaluer aussi le risque hypoglycémique diurne.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies."
       ],
-      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 3,
@@ -665,9 +665,9 @@
         "Si sous-dosage reproductible, diminuer g/U.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires."
       ],
-      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 4,
@@ -678,9 +678,9 @@
         "Envisager la fonction repas à absorption lente.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Éviter un supplément tardif empirique : risque de cumul.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires."
       ],
-      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 5,
@@ -688,12 +688,12 @@
       "fields": [
         "Défaut de perfusion, insuline altérée ou besoins accrus.",
         "Confirmer au lecteur, mesurer les cétones, vérifier la canule et la réponse aux corrections.",
-        "Traiter le défaut de perfusion avant tout réglage.",
-        "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
-        "Remplacer le dispositif suspect ; injection selon protocole individuel. Évaluation urgente si signes de cétose importante ou altération clinique. Ne pas attendre l’algorithme.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Traiter en priorité le défaut de perfusion suspecté : remplacer le dispositif et corriger par injection selon le protocole individuel.",
+        "Ne pas attendre une adaptation algorithmique.",
+        "Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.",
+        "Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation."
       ],
-      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 6,
@@ -704,9 +704,9 @@
         "Relever la cible nocturne si excès automatisé.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Priorité à la prévention des hypoglycémies.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes."
       ],
-      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 7,
@@ -717,9 +717,9 @@
         "Augmenter g/U si excès prandial démontré.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires."
       ],
-      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 8,
@@ -730,9 +730,9 @@
         "Revoir sensibilité, durée et cible du calculateur si correction utilisateur excessive.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Ne pas assimiler IOB et insuline réellement active après injection externe.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive."
       ],
-      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 9,
@@ -743,9 +743,9 @@
         "Ease-off et/ou cible plus haute, anticiper 1–2 h.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées."
       ],
-      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 10,
@@ -754,11 +754,11 @@
         "Alternance hypo, resucrage, hyper et corrections ; repas irréguliers ou interruptions.",
         "Prioriser TBR puis identifier le mécanisme dominant.",
         "Corriger le mécanisme dominant avant de modifier plusieurs paramètres.",
-        "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
+        "",
         "Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer CV, TIR, TBR et fréquence du mécanisme dominant."
       ],
-      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 11,
@@ -769,9 +769,9 @@
         "Les données repas sont utilisées par le modèle ; effet quantitatif inconnu. Favoriser annonce correcte.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Ne pas saisir de faux glucides pour forcer une correction.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer doses réellement administrées, excursions et recours au calculateur."
       ],
-      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 12,
@@ -779,12 +779,12 @@
       "fields": [
         "Bolus oublié ou retardé avec délivrance automatique déjà augmentée.",
         "Vérifier délai depuis repas, tendance et IOB.",
-        "Envisager une dose réduite selon délai, tendance et IOB ; au-delà de 60 min, consensus P privilégie la correction recommandée par le système. Individualiser.",
-        "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
+        "Selon le consensus international, envisager un demi-bolus à 30–60 min du repas ; au-delà, envisager la correction proposée par le système. Individualiser selon tendance et insuline active.",
+        "Ne pas appliquer automatiquement une dose complète tardive.",
         "Ne pas administrer rétroactivement un bolus complet sans analyse.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul."
       ],
-      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 13,
@@ -795,9 +795,9 @@
         "Revoir sensibilité, durée et cible du calculateur si correction utilisateur excessive.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Éviter cumul et faux glucides.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires."
       ],
-      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 14,
@@ -808,9 +808,9 @@
         "Envisager Boost si approprié, jamais pour traiter la cétose.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins."
       ],
-      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 15,
@@ -821,9 +821,9 @@
         "Examiner évolution du modèle adaptatif et besoins réels.",
         "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
         "Ne pas réinitialiser sans indication fabricant et plan sécurisé.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel."
       ],
-      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 16,
@@ -832,11 +832,11 @@
         "Perte de signal, alarmes, limites ou problème matériel.",
         "Identifier motif exact et durée ; vérifier matériel et basal de secours.",
         "Suivre la procédure du manuel de la version et vérifier les réglages de secours.",
-        "Basal manuel et durée programmable : pas de levier direct de l’automatisation.",
+        "",
         "Ne pas intensifier les réglages pour résoudre une perte de connectivité.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence, durée et motifs des interruptions après résolution de la cause."
       ],
-      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     }
   ],
   "liberty": [
@@ -849,9 +849,9 @@
         "Revoir la cible nocturne si approprié.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Ne pas intensifier en présence d’hypoglycémies concomitantes.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique."
       ],
-      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 2,
@@ -862,9 +862,9 @@
         "Revoir la cible nocturne si approprié.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Évaluer aussi le risque hypoglycémique diurne.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies."
       ],
-      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 3,
@@ -875,9 +875,9 @@
         "Analyser repas, cible et délivrance ; discuter prébolus ponctuel ou retour hybride si excursions répétées.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Éviter les corrections tardives empiriques.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires."
       ],
-      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 4,
@@ -888,9 +888,9 @@
         "Analyser repas et délivrance ; discuter retour hybride si excursions répétées.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Éviter un supplément tardif empirique : risque de cumul.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires."
       ],
-      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 5,
@@ -898,12 +898,12 @@
       "fields": [
         "Défaut de perfusion, insuline altérée ou besoins accrus.",
         "Confirmer au lecteur, mesurer les cétones, vérifier la canule et la réponse aux corrections.",
-        "Traiter le défaut de perfusion avant tout réglage.",
-        "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
-        "Remplacer le dispositif suspect ; injection selon protocole individuel. Évaluation urgente si signes de cétose importante ou altération clinique. Ne pas attendre l’algorithme.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Traiter en priorité le défaut de perfusion suspecté : remplacer le dispositif et corriger par injection selon le protocole individuel.",
+        "Ne pas attendre une adaptation algorithmique.",
+        "Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.",
+        "Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation."
       ],
-      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 6,
@@ -914,9 +914,9 @@
         "Revoir la cible nocturne si excès automatisé.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Priorité à la prévention des hypoglycémies.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes."
       ],
-      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 7,
@@ -927,9 +927,9 @@
         "Analyser délivrance et bolus ponctuels ; revoir la cible si excès automatisé démontré.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Éviter les corrections tardives empiriques.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires."
       ],
-      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 8,
@@ -940,9 +940,9 @@
         "Éviter les corrections tardives empiriques ; analyser les bolus utilisateur éventuels.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Ne pas assimiler IOB et insuline réellement active après injection externe.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive."
       ],
-      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 9,
@@ -953,9 +953,9 @@
         "Anticiper Ease-off si baisse attendue.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées."
       ],
-      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 10,
@@ -964,11 +964,11 @@
         "Alternance hypo, resucrage, hyper et corrections ; repas irréguliers ou interruptions.",
         "Prioriser TBR puis identifier le mécanisme dominant.",
         "Corriger le mécanisme dominant avant de modifier plusieurs paramètres.",
-        "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
+        "",
         "Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer CV, TIR, TBR et fréquence du mécanisme dominant."
       ],
-      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 13,
@@ -979,9 +979,9 @@
         "Éviter les corrections tardives empiriques ; analyser les bolus utilisateur éventuels.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Éviter cumul et faux glucides.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires."
       ],
-      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 14,
@@ -992,9 +992,9 @@
         "Envisager Boost si disponible, après vérification de la perfusion.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins."
       ],
-      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 15,
@@ -1005,9 +1005,9 @@
         "Examiner évolution du modèle adaptatif et besoins réels.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Ne pas réinitialiser sans indication fabricant et plan sécurisé.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel."
       ],
-      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 16,
@@ -1016,11 +1016,11 @@
         "Perte de signal, alarmes, limites ou problème matériel.",
         "Identifier motif exact et durée ; vérifier matériel et basal de secours.",
         "Suivre la procédure du manuel de la version et vérifier les réglages de secours.",
-        "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
+        "",
         "Ne pas intensifier les réglages pour résoudre une perte de connectivité.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer fréquence, durée et motifs des interruptions après résolution de la cause."
       ],
-      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     },
     {
       "num": 17,
@@ -1031,9 +1031,9 @@
         "Discuter maintien Liberty ou retour hybride selon résultats réels et charge thérapeutique ; prébolus ponctuel si approprié.",
         "Ratio et durée programmable : pas de levier direct pour intensifier Liberty.",
         "Si Auto mode OFF, reprendre les bolus habituels ; non recommandé avant 13 ans ou pendant la grossesse selon notice.",
-        "Comparer des journées similaires ; documenter TIR/TBR et intervention. Réévaluation rapprochée si hypoglycémie ou risque de cétose."
+        "Comparer TIR, TBR, excursions et charge thérapeutique dans le mode choisi."
       ],
-      "source": "OPT-17 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire."
+      "source": "OPT-17 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive."
     }
   ]
 }

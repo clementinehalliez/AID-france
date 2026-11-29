@@ -17,20 +17,20 @@
 | Sans données capteur | Mode Automatisé : Limité possible initialement. |
 | Poids / DQT | Aucune saisie directe nécessaire. |
 ## 3 Paramètres réglables
-| Paramètre | Valeurs et rôle |
-|---|---|
-| Cible | 1,10–1,50 g/L ; pas 0,10 ; 8 segments. Agit sur l’algorithme et le calculateur de bolus. |
-| Seuil correction | Cible à 2,00 g/L ; pas 0,01 ; 8 segments. Bolus. |
-| Ratio I/G | 1–150 g/U ; pas 0,1 ; 8 segments. Bolus. |
-| Sensibilité | 0,01–4 g/L/U ; pas 0,01 ; 8 segments. Bolus. |
-| Durée action | 2–6 h ; pas 30 min. IOB des bolus. |
-| Correction inverse | Activée / désactivée. Bolus repas. |
-| Glucose min. calcul | 0,50–0,70 g/L ; pas 0,01. Sécurité bolus. |
-| Basal programmé | Pas 0,05 U/h ; 24 segments ; 12 programmes. Mode manuel, initialisation et mode limité. |
-| Basal maximal | 0,05–30 U/h ; pas 0,05. Manuel. |
-| Bolus maximal | Jusqu’à 30 U. Bolus utilisateur. |
+| Paramètre | Plage et incrément | Algorithme | Calculateur |
+|---|---|---|---|
+| Glucose cible | 1,10–1,50 g/L ; pas 0,10 ; 8 segments | Direct | Direct |
+| Corriger si supérieur à | De la cible jusqu’à 2,00 g/L ; pas discordant : 0,01 ou 0,10 ; 8 segments | Indirect possible | Direct |
+| Ratio I/G | 1–150 g/U ; pas 0,1 ; 8 segments | Indirect possible | Direct |
+| Sensibilité | 0,01–4 g/L/U ; pas 0,01 ; 8 segments | Indirect possible | Direct |
+| Durée d’action | 2–6 h ; pas 30 min ; défaut 4 h | Indirect possible | Direct |
+| Correction inverse | Activée/désactivée | Indirect possible | Direct |
+| Glucose minimal | 0,50–0,70 g/L ; pas 0,01 | Aucun effet direct | Sécurité |
+| Basal programmé | Pas 0,05 U/h ; 24 segments ; 12 programmes | Initialisation / secours | Non |
+| Basal maximal | 0,05–30 U/h ; pas 0,05 | Manuel uniquement | Non |
+| Bolus maximal | Jusqu’à 30 U ; pas de limite non confirmé | Aucun effet direct | Limite |
 
-**La cible est le principal levier direct après initialisation.** Les bolus peuvent influencer indirectement l’adaptation via la DQT.
+Les détails dépliables précisent les effets cliniques et les incertitudes.
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
@@ -83,16 +83,18 @@
 | Activation | Données capteur, nouvelle glycémie si requise, aucun bolus/basal temporaire en cours ; liste SmartGuard satisfaite. |
 | DQT | 8–250 U/j ; historique réel, pas de saisie du poids ou de DQT. |
 ## 3 Paramètres réglables
-| Paramètre | Valeurs et rôle |
-|---|---|
-| Cible SmartGuard | 1,00 / 1,10 / 1,20 g/L ; agit sur l’Auto basal. |
-| Durée active (AIT) | 2–8 h, pas 15 min ; défaut 4 h ; calcul des corrections. Initialement 2–3 h selon fabricant. |
-| Ratio | 1–200 g/U ; 8 segments ; calcul du bolus repas. |
-| Autocorrections | Activables ; défaut oui. |
-| Sensibilité | 0,05–4 g/L/U ; manuel seulement. |
-| Cible manuelle | 0,60–2,50 g/L ; mode manuel uniquement. |
-| Basal maximal | 0–35 U/h ; manuel, pas de levier direct en boucle. |
-| Bolus maximal | 0–25 U ; bolus utilisateur. |
+| Paramètre | Plage et incrément | Algorithme | Calculateur |
+|---|---|---|---|
+| Cible SmartGuard | 1,00 / 1,10 / 1,20 g/L ; pas 0,10 | Direct : Auto basal ; autocorrection : cible fixe 1,20 | Cible de correction fixe |
+| AIT | 2–8 h ; pas 15 min ; défaut 4 h | Direct : autocorrections ; Auto basal non établi | Direct : correction |
+| Ratio I/G | 1–9,9 : pas 0,1 ; 10–200 : pas 1 g/U ; 8 segments | Indirect possible | Direct : repas |
+| Autocorrections | Activées/désactivées | Direct : autocorrections | Non |
+| Sensibilité | 0,05–4 g/L/U ; pas 0,01 | Manuel uniquement | Manuel uniquement |
+| Cible manuelle | 0,60–2,50 g/L ; pas 0,01 | Manuel uniquement | Manuel uniquement |
+| Basal programmé et maximal | 0–35 U/h ; pas 0,025 jusqu’à 0,975 ; 0,05 de 1 à 9,95 ; 0,10 dès 10 | Manuel / secours | Non |
+| Bolus maximal | 0–25 U ; pas non confirmé | Aucun réglage direct | Limite |
+
+Les détails dépliables précisent les effets cliniques et les incertitudes.
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
@@ -120,7 +122,19 @@
 | Hypoglycémie après correction | Allonger l’AIT si excès confirmé. |
 | Effort | Objectif temporaire 1–2 h avant si baisse attendue. |
 ## 8 Safe Meal Bolus
-Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus. Comparer dose théorique et délivrée ; aucune comparaison directe des ratios horaires démontrée. Ne pas utiliser de faux glucides. [FAQ fabricant](https://www.medtronic-diabetes.com/en-IE/help-center/faqs/my-bolus-amount-seems-lower-i-was-expecting-when-using-smartguardtm-feature) ; manuel SG2 pp. 196–201.
+**Principe :** SmartGuard réduit le bolus repas si une hypoglycémie est prédite dans les 4 heures suivantes.
+
+**Données prises en compte :** glucose et tendance, insuline active et délivrances automatiques récentes, glucides déclarés et glucides restant à absorber.
+
+**En pratique :** ne pas majorer artificiellement les glucides. Même si le bolus proposé est nul, les glucides peuvent être enregistrés.
+
+| Module | Fonction |
+|---|---|
+| Safe Meal Bolus | Réduction prédictive du bolus repas |
+| Safe Correction Bolus | Limitation prédictive des autocorrections |
+| Meal Detection | Intensification des autocorrections lors d’une hausse compatible avec un repas |
+
+[FAQ fabricant](https://www.medtronic-diabetes.com/en-IE/help-center/faqs/my-bolus-amount-seems-lower-i-was-expecting-when-using-smartguardtm-feature) ; manuel SG2 pp. 196–201.
 # ciq
 ## 1 Algorithme
 
@@ -139,16 +153,18 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 | Profil complet | Basal, facteur, ratio, cible, durée ; glucides activés. |
 | Activation | Profil actif, Control-IQ activé ; données capteur pour modulation. Pas de délai préalable de 48 h. |
 ## 3 Paramètres réglables
-| Paramètre | Valeurs et rôle |
-|---|---|
-| Basal | 0 ou 0,1–15 U/h ; référence directe de la modulation automatique. |
-| Facteur | 0,01–6 g/L/U ; agit sur la boucle et le calculateur de bolus. |
-| Ratio | 1–300 g/U ; calcul du bolus repas. |
-| Cible profil | 0,70–2,50 g/L ; remplacée par 1,10 en boucle. |
-| Durée action | 2–8 h hors boucle ; 5 h en boucle. |
-| Limite basale | 0,2–15 U/h ; défaut 3 ; mode manuel uniquement. |
-| Bolus max | 1–25 U ; bolus utilisateur. |
-| Profils | 6 profils, 16 segments chacun. |
+| Paramètre | Plage et incrément | Algorithme | Calculateur |
+|---|---|---|---|
+| Basal | 0 ou 0,1–15 U/h ; pas 0,001 dès 0,1 | Direct | Non |
+| Facteur de correction | 0,01–6 g/L/U ; pas 0,01 | Direct | Direct |
+| Ratio I/G | 1–300 g/U ; pas 0,1 sous 10 ; au-delà non confirmé | Indirect possible | Direct |
+| Cible du profil | 0,70–2,50 g/L ; pas 0,01 | Non en boucle | Hors boucle |
+| Durée d’action | 2–8 h ; pas 1 min | 5 h imposées | 5 h imposées en boucle |
+| Limite basale | 0,2–15 U/h ; défaut 3 ; pas non confirmé | Manuel uniquement | Non |
+| Bolus maximal | 1–25 U ; pas non confirmé | Pas de réglage direct | Limite |
+| Poids / DQT | 25–140 kg / 10–100 U/j ; pas non confirmé | Entrées requises ; DQT : limites | Non |
+
+Les détails dépliables précisent les effets cliniques et les incertitudes.
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
@@ -197,16 +213,20 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 | Configuration | Cible personnalisée, calculateur de bolus, basal de secours sur pompe. |
 | Activation | Application configurée, pompe et capteur appairés, données disponibles, Auto mode demandé. |
 ## 3 Paramètres réglables
-| Paramètre | Valeurs et rôle |
-|---|---|
-| Cible personnalisée | 0,80–1,98 g/L ; défaut 1,04 ; segments 30 min. <0,90 déconseillé hors grossesse. |
-| Poids | Entrée du modèle ; actualiser si changement. |
-| Ratio / facteur | Segments 30 min ; calculateur uniquement. |
-| Cible bolus | 0,80–1,98 g/L ; indépendante. |
-| Glucose min. | 0,50–0,80 g/L ; calculateur de bolus. |
-| Suggestion max. | 0,5–30 U, pas 0,5 U ; calculateur de bolus. |
-| Durée action | 2–8 h ; estimation de l’IOB des bolus. |
-| Basal pompe | Mode manuel et secours ; ne sert pas de référence à la modulation automatique. |
+| Paramètre | Plage et incrément | Algorithme | Calculateur |
+|---|---|---|---|
+| Cible personnalisée | 0,80–1,98 g/L ; défaut 1,04 ; segments 30 min ; pas français non confirmé | Direct | Non |
+| Poids | 10–300 kg ; pas 1 kg | Entrée du modèle | Non |
+| DQT initiale | 5–350 U/j ; pas 1 U/j | Initialisation | Non |
+| Ratio I/G | Segments 30 min ; plage et pas non retrouvés | Indirect possible | Direct |
+| Sensibilité | Segments 30 min ; plage et pas non retrouvés | Indirect possible | Direct |
+| Cible du bolus | 0,80–1,98 g/L ; pas non retrouvé | Indirect possible | Direct |
+| Glucose minimal | 0,50–0,80 g/L ; pas non retrouvé | Aucun effet direct | Sécurité |
+| Durée d’action | 2–8 h ; pas non retrouvé | Indirect possible | Direct |
+| Suggestion maximale | 0,5–30 U ; pas 0,5 | Aucun effet direct | Limite |
+| Basal pompe | Selon pompe | Manuel / secours | Non |
+
+Les détails dépliables précisent les effets cliniques et les incertitudes.
 ## 4 Insuline active et limites
 | Élément | Description |
 |---|---|
@@ -282,6 +302,18 @@ Le ratio plus agressif ne garantit pas une augmentation proportionnelle du bolus
 
 🟢 Action directe en boucle ; 🟡 calculateur de bolus ; 🔵 manuel / secours / initialisation ; × non réglable ; ? non établi. OP5 : cible commune boucle et calculateur ; 780G et Control-IQ : cible de correction imposée en boucle. CamAPS : DQT initiale ; Control-IQ : DQT saisie pour les limites ; poids obligatoire, rôle précis non établi. Effets indirects via les doses possibles.
 
+## Incréments principaux
+| Paramètre | Omnipod 5 | MiniMed 780G | Control-IQ | CamAPS FX |
+|---|---|---|---|---|
+| Cible algorithmique | 0,10 g/L | 0,10 g/L | Fixe | Pas français non confirmé |
+| Seuil de correction | Discordance 0,01 / 0,10 | Non réglable en boucle | Non réglable en boucle | Pas de seuil indépendant |
+| Ratio I/G | 0,1 g/U | 0,1 ou 1 g/U | 0,1 sous 10 ; reste ND | ND |
+| Sensibilité | 0,01 g/L/U | 0,01 g/L/U | 0,01 g/L/U | ND |
+| Durée d’action | 30 min | 15 min | 1 min hors boucle | ND |
+| Basal | 0,05 U/h | 0,025 / 0,05 / 0,10 U/h | 0,001 U/h dès 0,1 | Selon pompe |
+
+ND : non documenté dans les sources consultées.
+
 ## CamAPS hybride / Liberty — comparaison des modes
 | Paramètre | Hybride | Liberty |
 |---|---|---|
@@ -323,16 +355,20 @@ Pas d’annonce systématique des repas. Si un gros repas entraîne des excursio
 
 **Éviter les corrections tardives empiriques : risque de cumul insulinique.**
 ## 4 Réglages et fonctions
-| Paramètre | Rôle |
-|---|---|
-| Cible personnalisée / horaire | Algorithme |
-| Boost / Ease-off | Algorithme (disponibilité à confirmer selon version) |
-| Ratio I/G | Calculateur |
-| Sensibilité | Calculateur |
-| Durée d'action 2–8 h | Calculateur |
-| Basal programmé | Manuel / secours |
+| Paramètre | Plage et incrément | Algorithme | Calculateur |
+|---|---|---|---|
+| Cible personnalisée | 0,80–1,98 g/L ; défaut 1,04 ; segments 30 min ; pas français non confirmé | Direct | Non |
+| Poids | 10–300 kg ; pas 1 kg | Entrée du modèle | Non |
+| DQT initiale | 5–350 U/j ; pas 1 U/j | Initialisation | Non |
+| Ratio I/G | Segments 30 min ; plage et pas non retrouvés | Indirect possible | Si bolus utilisateur : Direct |
+| Sensibilité | Segments 30 min ; plage et pas non retrouvés | Indirect possible | Si bolus utilisateur : Direct |
+| Cible du bolus | 0,80–1,98 g/L ; pas non retrouvé | Indirect possible | Si bolus utilisateur : Direct |
+| Glucose minimal | 0,50–0,80 g/L ; pas non retrouvé | Aucun effet direct | Sécurité |
+| Durée d’action | 2–8 h ; pas non retrouvé | Indirect possible | Si bolus utilisateur : Direct |
+| Suggestion maximale | 0,5–30 U ; pas 0,5 | Aucun effet direct | Limite |
+| Basal pompe | Selon pompe | Manuel / secours | Non |
 
-Bolus assistant et Ajouter un repas disponibles selon la fiche source ; vérifier la version. Les réglages du calculateur ne sont pas des leviers directs de Liberty.
+Les détails dépliables précisent les effets cliniques et les incertitudes.
 ## 5 Hypoglycémie et activité
 Resucrage : Ajouter un repas → Traitement contre l'hypoglycémie. Évite la couverture insulinique spécifique de ces glucides. Vérifier la disponibilité selon version.
 
@@ -356,12 +392,7 @@ Hyperglycémie persistante : glycémie capillaire, cétones, canule, perfusion e
 
 Orientations cliniques, non démontrées par essai randomisé.
 ## 8 Efficacité : données préliminaires
-| Indicateur | Hybride | Liberty |
-|---|---|---|
-| TIR 0,70–1,80 g/L | 70,8 % | 65,8 % |
-| Bolus / jour | 3,9 | 1,5 |
-
-Environ 600 utilisateurs, congrès 2026 : −5 points de TIR, −62 % de bolus ; pas de hausse importante du TBR rapportée. **Chiffres non vérifiés dans la communication originale ; non randomisé. CamAPS HX non extrapolable.**
+Les chiffres de congrès 2026 n’ont pas été vérifiés dans la communication originale. Ils ne sont pas présentés comme résultats établis. Voir les compléments techniques pour la traçabilité. Les essais CamAPS HX ne sont pas directement extrapolables.
 ## 9 Message consultation
 **Moins de contraintes prandiales, sans garantie de meilleure performance glycémique.**
 

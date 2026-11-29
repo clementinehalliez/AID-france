@@ -32,3 +32,11 @@ SmartGuard / MiniMed 780G : ajout du **Safe Meal Bolus** (réduction prédictive
 **Sources :** C1 RevAU 06/07/2026 pp. 68–69 ; documentation dédiée identifiée dans référentiel partie 5 § 13 (non relue intégralement ici : accès web CamDiab limité au JavaScript, page mylife non récupérée). Données observationnelles 2026 rapportées lors de la fiche 06, communication originale non vérifiée. Statut français commercial/réglementaire et remboursement non confirmés ; ne pas déduire du lancement européen.
 
 **Fichiers révisés dans les copies livrées :** REFERENTIEL_AID_FRANCE.md (complément comparatif et partie 5 § 13), 05_OPTIMISATION_CLINIQUE.md (OPT-17), 06_VEILLE_ET_MISES_A_JOUR.md (présente entrée). Autres systèmes conservés sans nouvel audit. Remplacement des pièces jointes du projet à effectuer si non disponible automatiquement.
+
+
+## V9 — contre-audit et reformulation
+- Omnipod 5 : divergence documentaire sur le pas de « Corriger si supérieur à » ; interface française à confirmer.
+- Incréments variables 780G et pas basal Control-IQ intégrés aux fiches et au comparatif.
+- CamAPS : pas français de cible non confirmé ; autres pas manquants explicités.
+- Liberty : chiffres de congrès retirés de la fiche rapide, conservés comme non vérifiés dans le référentiel.
+- 79 synthèses révisées ; validation bibliographique individuelle non exhaustive.

@@ -1,8 +1,7 @@
-# AID Référence France V8
+# AID Référence France V9
 
-Depuis V6 : remplacer app.js, style.css, index.html, sw.js, README.md et déposer data/optimisation.json dans data. Conserver .github/workflows/pages.yml. Depuis une version plus ancienne, transférer tous les fichiers hors .github. Attendre Actions puis actualiser.
+Depuis V8 : remplacer app.js, style.css, index.html, sw.js, README.md et tous les fichiers du dossier data. Conserver le workflow .github/workflows/pages.yml existant. Attendre la réussite de GitHub Actions puis actualiser le site.
 
-Optimisation : 79 synthèses par système (16 × 4 + 15 Liberty), issues du Markdown provisoire, sans nouvel audit primaire exhaustif. Les passages originaux restent indexés. Validation médicale avant diffusion.
+V9 : 79 synthèses révisées, paramètres dépliables, incréments et effets séparés, schéma Safe Meal Bolus et exemple pédagogique, comparatif enrichi. Les données Liberty non vérifiées sont retirées de la fiche rapide. Corpus provisoire : validation médicale avant diffusion. Incréments discordants ou inconnus signalés. Chemins de menus et valeurs par défaut non exhaustifs.
 
-## V8
-Reformulation des fiches synthétiques, sans changement intentionnel des valeurs ni des recommandations. Audit primaire exhaustif non réalisé. Pour mettre à jour depuis V7 : transférer index.html, sw.js, README.md et data/fiches.md (ou le dossier data complet). Le workflow reconstruit index.json.
+Tests : compilation Python, syntaxe JavaScript, intégrité des 79 entrées et des fichiers du cache. Pas de test sur téléphone ni de déploiement GitHub effectué ici.

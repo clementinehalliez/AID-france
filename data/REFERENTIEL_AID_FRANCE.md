@@ -160,7 +160,7 @@ Valeurs du guide S1 pp. 459–460 ; influence : pp. 267–277, 375, 379, 383. Co
 | Paramètre | Valeurs | SmartAdjust en mode automatisé établi | SmartBolus / manuel |
 |---|---|---|---|
 | Glucose cible | 1,10–1,50 g/L, pas 0,10 ; 8 segments | Directe | Cible des corrections |
-| Corriger si supérieur à | Cible à 2,00 g/L, pas 0,01 ; 8 segments | Pas de réglage direct | Seuil de correction |
+| Corriger si supérieur à | De la cible à 2,00 g/L ; pas discordant (0,01 dans le manuel FR p. 460, 0,10 dans d’autres documents Insulet) ; 8 segments | Pas de réglage direct | Seuil de correction |
 | Ratio I/G | 1–150 g/U, pas 0,1 ; 8 segments | Indirecte via doses administrées | Bolus repas |
 | Facteur de correction | 0,01–4,00 g/L/U, pas 0,01 ; 8 segments | Pas de réglage direct | Bolus correction |
 | Durée d'action | 2–6 h, pas 30 min | Aucun effet direct ; effet indirect potentiel via IQT (voir § 5.1) | InA des bolus |

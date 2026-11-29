@@ -1,0 +1,334 @@
+{
+  "op5": [
+    [
+      "Glucose cible",
+      "1,10–1,50 g/L ; pas 0,10 ; 8 segments",
+      "Direct",
+      "Direct",
+      "Abaisser la cible intensifie la réponse automatique et peut augmenter la correction proposée."
+    ],
+    [
+      "Corriger si supérieur à",
+      "De la cible jusqu’à 2,00 g/L ; pas discordant : 0,01 ou 0,10 ; 8 segments",
+      "Indirect possible",
+      "Direct",
+      "Abaisser le seuil permet de proposer des corrections plus tôt, sans changer la cible automatique. Guide français p. 460 : 0,01 ; autres documents Insulet : 0,10. Interface française à confirmer."
+    ],
+    [
+      "Ratio I/G",
+      "1–150 g/U ; pas 0,1 ; 8 segments",
+      "Indirect possible",
+      "Direct",
+      "Diminuer les g/U augmente le bolus repas."
+    ],
+    [
+      "Sensibilité",
+      "0,01–4 g/L/U ; pas 0,01 ; 8 segments",
+      "Indirect possible",
+      "Direct",
+      "Diminuer le facteur augmente la correction calculée."
+    ],
+    [
+      "Durée d’action",
+      "2–6 h ; pas 30 min ; défaut 4 h",
+      "Indirect possible",
+      "Direct",
+      "Modifie l’IOB des bolus, pas le modèle interne."
+    ],
+    [
+      "Correction inverse",
+      "Activée/désactivée",
+      "Indirect possible",
+      "Direct",
+      "Réduit le bolus repas sous la cible."
+    ],
+    [
+      "Glucose minimal",
+      "0,50–0,70 g/L ; pas 0,01",
+      "Aucun effet direct",
+      "Sécurité",
+      "Bloque le calcul sous le seuil."
+    ],
+    [
+      "Basal programmé",
+      "Pas 0,05 U/h ; 24 segments ; 12 programmes",
+      "Initialisation / secours",
+      "Non",
+      "Ne pilote pas directement le basal automatique après initialisation."
+    ],
+    [
+      "Basal maximal",
+      "0,05–30 U/h ; pas 0,05",
+      "Manuel uniquement",
+      "Non",
+      "Ne règle pas le plafond automatique."
+    ],
+    [
+      "Bolus maximal",
+      "Jusqu’à 30 U ; pas de limite non confirmé",
+      "Aucun effet direct",
+      "Limite",
+      "Dose de bolus : pas 0,05 U."
+    ]
+  ],
+  "780g": [
+    [
+      "Cible SmartGuard",
+      "1,00 / 1,10 / 1,20 g/L ; pas 0,10",
+      "Direct : Auto basal ; autocorrection : cible fixe 1,20",
+      "Cible de correction fixe",
+      "Abaisser la cible intensifie l’Auto basal."
+    ],
+    [
+      "AIT",
+      "2–8 h ; pas 15 min ; défaut 4 h",
+      "Direct : autocorrections ; Auto basal non établi",
+      "Direct : correction",
+      "Raccourcir peut augmenter les corrections."
+    ],
+    [
+      "Ratio I/G",
+      "1–9,9 : pas 0,1 ; 10–200 : pas 1 g/U ; 8 segments",
+      "Indirect possible",
+      "Direct : repas",
+      "Diminuer les g/U augmente le bolus théorique ; Safe Meal Bolus peut le réduire."
+    ],
+    [
+      "Autocorrections",
+      "Activées/désactivées",
+      "Direct : autocorrections",
+      "Non",
+      "Objectif temporaire désactive les autocorrections."
+    ],
+    [
+      "Sensibilité",
+      "0,05–4 g/L/U ; pas 0,01",
+      "Manuel uniquement",
+      "Manuel uniquement",
+      "Ne pilote pas la sensibilité interne SmartGuard."
+    ],
+    [
+      "Cible manuelle",
+      "0,60–2,50 g/L ; pas 0,01",
+      "Manuel uniquement",
+      "Manuel uniquement",
+      "Sans effet direct en boucle."
+    ],
+    [
+      "Basal programmé et maximal",
+      "0–35 U/h ; pas 0,025 jusqu’à 0,975 ; 0,05 de 1 à 9,95 ; 0,10 dès 10",
+      "Manuel / secours",
+      "Non",
+      "Ne règle pas le plafond SmartGuard."
+    ],
+    [
+      "Bolus maximal",
+      "0–25 U ; pas non confirmé",
+      "Aucun réglage direct",
+      "Limite",
+      "Dose de bolus : pas sélectionnable 0,025 / 0,05 / 0,10 U."
+    ]
+  ],
+  "ciq": [
+    [
+      "Basal",
+      "0 ou 0,1–15 U/h ; pas 0,001 dès 0,1",
+      "Direct",
+      "Non",
+      "Modifier le segment concerné selon le mécanisme."
+    ],
+    [
+      "Facteur de correction",
+      "0,01–6 g/L/U ; pas 0,01",
+      "Direct",
+      "Direct",
+      "Diminuer le facteur rend la correction plus agressive."
+    ],
+    [
+      "Ratio I/G",
+      "1–300 g/U ; pas 0,1 sous 10 ; au-delà non confirmé",
+      "Indirect possible",
+      "Direct",
+      "Diminuer les g/U augmente le bolus repas."
+    ],
+    [
+      "Cible du profil",
+      "0,70–2,50 g/L ; pas 0,01",
+      "Non en boucle",
+      "Hors boucle",
+      "Cible de correction imposée à 1,10 en boucle."
+    ],
+    [
+      "Durée d’action",
+      "2–8 h ; pas 1 min",
+      "5 h imposées",
+      "5 h imposées en boucle",
+      "Réglable hors boucle seulement."
+    ],
+    [
+      "Limite basale",
+      "0,2–15 U/h ; défaut 3 ; pas non confirmé",
+      "Manuel uniquement",
+      "Non",
+      "Ne limite pas directement Control-IQ."
+    ],
+    [
+      "Bolus maximal",
+      "1–25 U ; pas non confirmé",
+      "Pas de réglage direct",
+      "Limite",
+      "Dose de bolus : 0,01 U au-delà de 0,05 U."
+    ],
+    [
+      "Poids / DQT",
+      "25–140 kg / 10–100 U/j ; pas non confirmé",
+      "Entrées requises ; DQT : limites",
+      "Non",
+      "6 profils, 16 segments chacun."
+    ]
+  ],
+  "camaps": [
+    [
+      "Cible personnalisée",
+      "0,80–1,98 g/L ; défaut 1,04 ; segments 30 min ; pas français non confirmé",
+      "Direct",
+      "Non",
+      "Pas de 0,1 mmol/L (0,018 g/L) décrit dans les études ; affichage français à confirmer."
+    ],
+    [
+      "Poids",
+      "10–300 kg ; pas 1 kg",
+      "Entrée du modèle",
+      "Non",
+      "Actualiser si changement."
+    ],
+    [
+      "DQT initiale",
+      "5–350 U/j ; pas 1 U/j",
+      "Initialisation",
+      "Non",
+      "Moyenne des cinq derniers jours."
+    ],
+    [
+      "Ratio I/G",
+      "Segments 30 min ; plage et pas non retrouvés",
+      "Indirect possible",
+      "Direct",
+      "Diminuer les g/U augmente le bolus repas."
+    ],
+    [
+      "Sensibilité",
+      "Segments 30 min ; plage et pas non retrouvés",
+      "Indirect possible",
+      "Direct",
+      "Diminuer le facteur augmente la correction."
+    ],
+    [
+      "Cible du bolus",
+      "0,80–1,98 g/L ; pas non retrouvé",
+      "Indirect possible",
+      "Direct",
+      "Indépendante de la cible personnalisée."
+    ],
+    [
+      "Glucose minimal",
+      "0,50–0,80 g/L ; pas non retrouvé",
+      "Aucun effet direct",
+      "Sécurité",
+      "Seuil du calculateur."
+    ],
+    [
+      "Durée d’action",
+      "2–8 h ; pas non retrouvé",
+      "Indirect possible",
+      "Direct",
+      "Distincte de la durée interne adaptative."
+    ],
+    [
+      "Suggestion maximale",
+      "0,5–30 U ; pas 0,5",
+      "Aucun effet direct",
+      "Limite",
+      "Limite de suggestion, pas plafond automatique. Bolus YpsoPump : pas fixe 0,10 U."
+    ],
+    [
+      "Basal pompe",
+      "Selon pompe",
+      "Manuel / secours",
+      "Non",
+      "Ne sert pas de référence à la modulation automatique."
+    ]
+  ],
+  "liberty": [
+    [
+      "Cible personnalisée",
+      "0,80–1,98 g/L ; défaut 1,04 ; segments 30 min ; pas français non confirmé",
+      "Direct",
+      "Non",
+      "Pas de 0,1 mmol/L (0,018 g/L) décrit dans les études ; affichage français à confirmer."
+    ],
+    [
+      "Poids",
+      "10–300 kg ; pas 1 kg",
+      "Entrée du modèle",
+      "Non",
+      "Actualiser si changement."
+    ],
+    [
+      "DQT initiale",
+      "5–350 U/j ; pas 1 U/j",
+      "Initialisation",
+      "Non",
+      "Moyenne des cinq derniers jours."
+    ],
+    [
+      "Ratio I/G",
+      "Segments 30 min ; plage et pas non retrouvés",
+      "Indirect possible",
+      "Si bolus utilisateur : Direct",
+      "Diminuer les g/U augmente le bolus repas."
+    ],
+    [
+      "Sensibilité",
+      "Segments 30 min ; plage et pas non retrouvés",
+      "Indirect possible",
+      "Si bolus utilisateur : Direct",
+      "Diminuer le facteur augmente la correction."
+    ],
+    [
+      "Cible du bolus",
+      "0,80–1,98 g/L ; pas non retrouvé",
+      "Indirect possible",
+      "Si bolus utilisateur : Direct",
+      "Indépendante de la cible personnalisée."
+    ],
+    [
+      "Glucose minimal",
+      "0,50–0,80 g/L ; pas non retrouvé",
+      "Aucun effet direct",
+      "Sécurité",
+      "Seuil du calculateur."
+    ],
+    [
+      "Durée d’action",
+      "2–8 h ; pas non retrouvé",
+      "Indirect possible",
+      "Si bolus utilisateur : Direct",
+      "Distincte de la durée interne adaptative."
+    ],
+    [
+      "Suggestion maximale",
+      "0,5–30 U ; pas 0,5",
+      "Aucun effet direct",
+      "Limite",
+      "Limite de suggestion, pas plafond automatique. Bolus YpsoPump : pas fixe 0,10 U."
+    ],
+    [
+      "Basal pompe",
+      "Selon pompe",
+      "Manuel / secours",
+      "Non",
+      "Ne sert pas de référence à la modulation automatique."
+    ]
+  ]
+}
