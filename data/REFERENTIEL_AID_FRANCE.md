@@ -1,6 +1,6 @@
 # Référentiel AID France — compilation des cinq référentiels
 
-Compilation du 27 novembre 2026. Les versions et statuts de validation propres à chaque document sont conservés. Les références abrégées sont locales à chaque partie. Les noms des cinq fichiers d’origine cités dans le texte renvoient désormais aux parties correspondantes de cette compilation. Les manuels et publications originaux restent prioritaires. Cette fusion ne constitue pas un nouvel audit scientifique.
+Compilation du 27 novembre 2026, révision ciblée du 29 novembre 2026 (v1.2 provisoire). Les versions et statuts de validation propres à chaque document sont conservés. Les références abrégées sont locales à chaque partie. Les noms des cinq fichiers d’origine cités dans le texte renvoient désormais aux parties correspondantes de cette compilation. Les manuels et publications originaux restent prioritaires. Cette fusion ne constitue pas un nouvel audit scientifique.
 
 ## Sommaire
 
@@ -46,6 +46,22 @@ Sources : O1 pp. 271, 375, 378–379 ; M1 pp. 186, 258–261 ; T1 ch. 28–29 et
 | Sommeil dédié | Non | Non | 1,125–1,20 ; pas d'autocorrection | Non |
 
 Control-IQ : seuils de modulation sur glucose prédit, pas une cible unique. CamAPS : fabricant déconseille cible <0,90 hors grossesse. Sources O1 ch. 22 ; M1 ch. SmartGuard ; T1 pp. 298–299 ; C1 pp. 61–62 ; E1 sections propres à chaque système.
+
+### Complément — incréments principaux (29/11/2026)
+
+| Paramètre | Omnipod 5 | MiniMed 780G | Control-IQ | CamAPS FX |
+|---|---|---|---|---|
+| Cible algorithmique | 0,10 g/L | 0,10 g/L | Fixe | Pas français non confirmé |
+| Seuil de correction | 0,10 g/L (interface confirmée) | Non réglable en boucle | Non réglable en boucle | Pas de seuil indépendant |
+| Ratio I/G | 0,1 g/U | 0,1 ou 1 g/U | 0,1 sous 10 ; reste ND | ND |
+| Sensibilité | 0,01 g/L/U | 0,01 g/L/U | 0,01 g/L/U | ND |
+| Durée d’action | 30 min | 15 min | 1 min hors boucle | ND |
+| Basal | 0,05 U/h | 0,025 / 0,05 / 0,10 U/h | 0,001 U/h dès 0,1 | Selon pompe |
+
+ND : non documenté dans les sources consultées.
+
+
+Correction du 29/11/2026 : pas de 0,10 g/L confirmé par observation clinique pour les deux réglages Omnipod 5. Version logicielle non précisée. La divergence avec le guide technique reste à tracer dans le journal de veille. Autres valeurs reprises de V9 sans nouvel audit.
 
 ## 3. Insuline active et corrections
 | Caractéristique | SmartAdjust | SmartGuard | Control-IQ 7.7 | CamAPS FX |
@@ -155,12 +171,12 @@ Le système tient compte de l'insuline résiduelle des bolus et calcule continue
 - **[NON DOCUMENTE]** Amplitude et sens de l’effet adaptatif d’une modification isolée de la durée d’action chez un patient donné.
 
 ## 6. Paramètres
-Valeurs du guide S1 pp. 459–460 ; influence : pp. 267–277, 375, 379, 383. Concordance générale S2 pp. 270–271 et S3 tableau 2.
+Valeurs du guide S1 pp. 459–460, sauf pas du seuil de correction : observation pratique du 29/11/2026 (version logicielle non précisée), divergence avec le manuel conservée dans le journal ; influence : pp. 267–277, 375, 379, 383. Concordance générale S2 pp. 270–271 et S3 tableau 2.
 
 | Paramètre | Valeurs | SmartAdjust en mode automatisé établi | SmartBolus / manuel |
 |---|---|---|---|
 | Glucose cible | 1,10–1,50 g/L, pas 0,10 ; 8 segments | Directe | Cible des corrections |
-| Corriger si supérieur à | De la cible à 2,00 g/L ; pas discordant (0,01 dans le manuel FR p. 460, 0,10 dans d’autres documents Insulet) ; 8 segments | Pas de réglage direct | Seuil de correction |
+| Corriger si supérieur à | De la cible à 2,00 g/L, pas 0,10 g/L confirmé sur interface par la clinicienne le 29/11/2026 ; 8 segments | Pas de réglage direct | Seuil de correction |
 | Ratio I/G | 1–150 g/U, pas 0,1 ; 8 segments | Indirecte via doses administrées | Bolus repas |
 | Facteur de correction | 0,01–4,00 g/L/U, pas 0,01 ; 8 segments | Pas de réglage direct | Bolus correction |
 | Durée d'action | 2–6 h, pas 30 min | Aucun effet direct ; effet indirect potentiel via IQT (voir § 5.1) | InA des bolus |
@@ -352,17 +368,17 @@ DIR = effet direct ; BOL = calculateur ; MAN = manuel ; IND = effet indirect pos
 
 | Paramètre | Plage | Mode manuel | Mode automatisé | Influence |
 |---|---|---|---|---|
-| Basal programmé | 0 ou 0,1–15 U/h, sous limite réglée | Débit de référence | Référence de modulation | DIR/MAN |
+| Basal programmé | 0 ou 0,1–15 U/h, pas 0,001 U/h dès 0,1, sous limite réglée | Débit de référence | Référence de modulation | DIR/MAN |
 | Limite basale | 0,2–15 U/h, défaut 3 | Limite des réglages | Peut être dépassée ; ne règle pas Control-IQ | MAN |
-| Facteur de correction | 0,01–6 g/L/U | Correction | Correction et plafond automatique | DIR/BOL |
+| Facteur de correction | 0,01–6 g/L/U, pas 0,01 | Correction | Correction et plafond automatique | DIR/BOL |
 | Ratio glucides | 1–300 g/U, pas de 0,1 sous 10 | Bolus repas | Bolus repas | BOL/IND |
-| Cible profil | 0,70–2,50 g/L | Calculateur | Remplacée par 1,10 g/L | MAN |
-| Durée d'insuline | 2–8 h, défaut 5 | Calculateur | 5 h imposées, bolus et ajustements basaux | MAN ; fixe en boucle |
+| Cible profil | 0,70–2,50 g/L, pas 0,01 | Calculateur | Remplacée par 1,10 g/L | MAN |
+| Durée d'insuline | 2–8 h, pas 1 min, défaut 5 | Calculateur | 5 h imposées, bolus et ajustements basaux | MAN ; fixe en boucle |
 | DQT saisie | 10–100 U/j | — | Calcul du plafond ; initialisation obligatoire | DIR |
 | Poids | 25–140 kg | — | Obligatoire à l'activation | mécanisme précis INC |
 | Bolus maximal utilisateur | 1–25 U | Limite bolus | Limite bolus utilisateur ; autocorrection plafonnée séparément à 6 U | BOL/MAN |
 
-Six profils, chacun jusqu'à 16 segments horaires pour basal, facteur, ratio et cible (CIQ1 ch. 2, 5). Durée d'insuline par profil. Réglages modifiables sur pompe par utilisateur formé en accord avec équipe. Incréments autres que ceux indiqués et défauts non vérifiés : ne pas inventer. Effet des paramètres actifs sur les calculs suivants ; délai clinique individualisé [DEDUCTION].
+Incréments Control-IQ : CIQ1 §33.3 p.346 ; pas des limites programmables non confirmé. Six profils, chacun jusqu'à 16 segments horaires pour basal, facteur, ratio et cible (CIQ1 ch. 2, 5). Durée d'insuline par profil. Réglages modifiables sur pompe par utilisateur formé en accord avec équipe. Incréments autres que ceux indiqués et défauts non vérifiés : ne pas inventer. Effet des paramètres actifs sur les calculs suivants ; délai clinique individualisé [DEDUCTION].
 
 ## 4. Cibles et modes
 [FABRICANT] CIQ1 pp. 298–299 ; [PUBLICATION] CIQ2 tableau 2. Seuils de glucose prédit à 30 min, g/L (multiplier par 100 pour mg/dL).
@@ -388,6 +404,8 @@ Les seuils ne sont pas personnalisables. Sommeil : planifiable ou manuel ; retou
 [FABRICANT] CIQ1 pp.302–303 : profil complet, glucides activés, poids et DQT basale + bolus nécessaires. DQT saisie utilisée pour déterminer débit maximal. CIQ1 p.294 décrit les doses quotidiennes réelles dans le calcul du plafond ; CIQ2 décrit une DQT estimée à partir des doses réelles. Ne pas assimiler cette estimation au basal adaptatif Omnipod. Fenêtre, fréquence, pondération, réinitialisation et conservation après remplacement non validées. Effet des bolus manuels sur les doses et IA immédiat ; influence adaptative spécifique des glucides non établie.
 
 ## 8. Bolus et repas
+
+Complément : voir 08_BOLUS_ET_CORRECTIONS.md. Le basal du profil actif est une référence directement exploitée par Control-IQ ; distinguer cette référence du plafond automatique dépendant notamment de la sensibilité, de la DQT estimée et de l’insuline active.
 [FABRICANT] CIQ1 ch.7, sections 7.6–7.9 : bolus repas, correction, dose manuelle et bolus rapide ; bolus prolongé possible en boucle, limité à 2 h contre 8 h hors boucle ; fraction correction administrée immédiatement. Un seul bolus prolongé actif. Attention au verrou temporel des autocorrections. Débit temporaire non disponible lorsque Control-IQ actif (CIQ2 tableau 1). Repas non annoncés : la boucle ne remplace pas le bolus. Ne pas systématiser une réduction chiffrée des bolus retardés sans analyser IA et tendance. Faux glucides à éviter ; effet spécifique sur apprentissage non documenté.
 
 ## 9. Fonctionnement dégradé
@@ -398,6 +416,16 @@ Les seuils ne sont pas personnalisables. Sommeil : planifiable ou manuel ; retou
 
 ## 11. Matériel et France
 [FABRICANT] CIQ1 ch.1–2 : réservoir 3 mL/300 U ; insulines U100 NovoRapid, Humalog, Admelog/lispro mentionnées par la notice (disponibilité française séparée). [REGLEMENTATION] CIQ3 : t:slim X2 Control-IQ 7.6, 7.7, 7.8.1, Dexcom G6/G7. Ne pas déduire la compatibilité de chaque capteur avec chaque sous-version du seul arrêté. Âge réglementaire, grossesse, liste exhaustive de remboursement, plateformes et compatibilité mobile à documenter séparément.
+
+### Actualisation France — 29/11/2026 (audit réglementaire antérieur, à reconfirmer avant diffusion)
+
+| Version | Situation française |
+|---|---|
+| Control-IQ 7.6 / 7.7 | Inscription LPPR documentée dans CIQ3 |
+| Control-IQ 7.8.1 | Inscription LPPR selon arrêté du 28/09/2026 ; bolus depuis smartphone et consultation des données via application compatible ; déploiement effectif à vérifier |
+| Control-IQ+ | Dossiers CNEDiMTS 8256 (Dexcom G7) et 8257 (Libre 3 Plus), ordre du jour du 17/11/2026 ; avis, LPPR et commercialisation non confirmés lors de l’audit précédent |
+
+Sources à contrôler avant diffusion : [arrêté](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054953296), [avis HAS 7.8.1](https://www.has-sante.fr/upload/docs/evamed/CNEDIMTS-8134_CONTROL%20IQ_28%20avril%202026_8134_avis.pdf), [ordre du jour CNEDiMTS](https://www.has-sante.fr/upload/docs/application/pdf/2026-11/dir2/odj_cnedimts_2026_11_17_bo.pdf). Un ordre du jour ne démontre ni avis favorable ni remboursement. Control-IQ+ : extension CE grossesse rapportée en juin 2026 ; ne pas extrapoler à 7.7/7.8.1. Basal temporaire en boucle et bolus prolongé jusqu’à 8 h décrits pour IQ+ dans les sources étrangères, non transposables à 7.7. Voir 08_BOLUS_ET_CORRECTIONS.md.
 
 ## 12. Optimisation clinique et questions-réponses
 [DEDUCTION] à partir de CIQ1 et CIQ2, à individualiser :
@@ -438,7 +466,7 @@ Poids : 10–300 kg, pas 1 kg ; DTQ initiale : moyenne des cinq derniers jours, 
 ## 4. Paramètres
 | Paramètre | Valeurs documentées | Effet direct Auto mode | Autre rôle |
 |---|---|---|---|
-| Cible personnalisée | 0,80–1,98 g/L (C2), défaut 1,04 g/L, segments de 30 min (C1 p. 61) | Oui | Distincte de cible bolus |
+| Cible personnalisée | 0,80–1,98 g/L (C2), défaut 1,04 g/L, segments de 30 min (C1 p. 61) ; pas de valeur en interface française non confirmé | Oui | Distincte de cible bolus |
 | Poids | 10–300 kg | Entrée du modèle | Actualiser si changement |
 | DTQ initiale | 5–350 U/j | Initialisation | Moyenne 5 jours |
 | Basal pompe | Voir manuel pompe | Non en tant que réglage de modulation | Manuel/secours |
@@ -501,6 +529,9 @@ Socle MPC adaptatif CamAPS : glucose, doses administrées, besoins appris et var
 - [DEDUCTION CLINIQUE] Liberty particulièrement pertinent si fatigue thérapeutique, difficulté de comptage ou bolus souvent omis ; hybride potentiellement préférable si prébolus bien réalisés et excellent TIR. Si excursions postprandiales répétées, analyser cible, repas, délivrance, puis discuter bolus ponctuel ou retour hybride. Comparer à l'usage réel, non à un hybride idéal. Pas de preuve comparative randomisée retenue ici.
 
 ### Efficacité et questions ouvertes
-[L3, NON VERIFIE] Environ 600 utilisateurs, TIR 70,8 % vers 65,8 % (−5 points), bolus 3,9 vers 1,5/j (−62 % descriptif), sans hausse importante du TBR rapportée. Ne pas citer comme résultat établi avant récupération du résumé original ; ne pas extrapoler les essais CamAPS HX. Le compromis charge thérapeutique/performance est une hypothèse clinique, pas une garantie individuelle. Statut commercial, réglementaire et remboursement français, versions compatibles, données comparatives et mécanismes propres à Liberty restent à vérifier.
+[L3, NON VERIFIE] Les chiffres observationnels de la fiche initiale sont retirés de la synthèse clinique faute de communication originale vérifiée (voir historique du 27/11). Ne pas citer comme résultat établi avant récupération du résumé original ; ne pas extrapoler les essais CamAPS HX. Le compromis charge thérapeutique/performance est une hypothèse clinique, pas une garantie individuelle. Statut commercial, réglementaire et remboursement français, versions compatibles, données comparatives et mécanismes propres à Liberty restent à vérifier.
 
 Historique : ajout § 13 et complément comparatif le 27/11/2026, après validation du contenu de la fiche 06 ; relecture directe C1 pp. 68–69. Pas de nouvel audit des autres systèmes.
+
+### Complément transversal V10
+Voir 08_BOLUS_ET_CORRECTIONS.md pour les bolus libres, corrections à la demande et restrictions par système. Voir 07_GROSSESSE_ET_AID.md pour la grossesse. Les nouvelles informations externes restent à reconfirmer avant diffusion.

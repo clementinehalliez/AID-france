@@ -11,6 +11,10 @@ for key,name,body in zip(keys+['optimisation','veille'],names+['Optimisation cli
     for i,(title,content) in enumerate([('Périmètre et version',chunks[0])]+[(chunks[j+1],chunks[j+2]) for j in range(1,len(chunks),3)]):
         sections.append(dict(id=f'{key}-{i}',title=title,html=md(content),text=content))
     pages.append(dict(id=key,name=name,sections=sections))
+for key,name,filename in [('grossesse','Grossesse et AID','07_GROSSESSE_ET_AID.md'),('bolus','Bolus et corrections','08_BOLUS_ET_CORRECTIONS.md')]:
+    body=(root/'data'/filename).read_text()
+    chunks=re.split(r'^## (.+)$',body,flags=re.M)
+    pages.append(dict(id=key,name=name,sections=[dict(id=f'{key}-{i}',title=t,html=md(c),text=c) for i,(t,c) in enumerate([('Périmètre et validation',chunks[0])]+list(zip(chunks[1::2],chunks[2::2])))]))
 pages.append(dict(id='liberty',name='CamAPS FX · Liberty',sections=[]))
 # Fiches synthétiques transcrites des PNG ; référentiels conservés séparément.
 for key,body in re.findall(r'^# (\w+)\n(.*?)(?=^# \w+\n|\Z)',(root/'data/fiches.md').read_text(),re.M|re.S):

@@ -9,10 +9,10 @@
     ],
     [
       "Corriger si supérieur à",
-      "De la cible jusqu’à 2,00 g/L ; pas discordant : 0,01 ou 0,10 ; 8 segments",
+      "De la cible à 2,00 g/L ; pas 0,10 observé ; 8 segments",
       "Indirect possible",
       "Direct",
-      "Abaisser le seuil permet de proposer des corrections plus tôt, sans changer la cible automatique. Guide français p. 460 : 0,01 ; autres documents Insulet : 0,10. Interface française à confirmer."
+      "Seuil du calculateur, pas de changement direct de cible automatique. Interface confirmée le 29/11/2026, version inconnue ; notice p.460 : 0,01 g/L."
     ],
     [
       "Ratio I/G",

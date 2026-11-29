@@ -40,3 +40,20 @@ SmartGuard / MiniMed 780G : ajout du **Safe Meal Bolus** (réduction prédictive
 - CamAPS : pas français de cible non confirmé ; autres pas manquants explicités.
 - Liberty : chiffres de congrès retirés de la fiche rapide, conservés comme non vérifiés dans le référentiel.
 - 79 synthèses révisées ; validation bibliographique individuelle non exhaustive.
+
+
+## Version 0.9 — 29/11/2026 — synchronisation documentaire
+
+- Omnipod 5 : ancien pas du seuil 0,01 g/L dans S1 p.460 ; nouveau pas pratique 0,10 g/L pour la cible et « Corriger si supérieur à », confirmé par la clinicienne le 29/11/2026. Version logicielle non précisée ; ne pas généraliser à toutes les versions. Divergence fabricant conservée. Aucun effet direct du seuil sur SmartAdjust.
+- Comparatif : ajout des incréments principaux repris du contre-audit V9 ; CamAPS pas français non confirmé, autres pas inconnus signalés. Control-IQ §33.3 p.346 : pas basal et durée ajoutés au tableau.
+- Safe Meal Bolus : contenu déjà présent dans le référentiel du 27/11, conservé ; pas de nouvelle validation de la formule propriétaire.
+- Liberty : retrait des chiffres observationnels non vérifiés de la synthèse technique ; statut français non confirmé.
+- Optimisation : ajout des 79 synthèses du document de travail V9 en annexe, maintien du socle transversal et de ses précautions. Validation bibliographique individuelle non exhaustive.
+- Fichiers livrés : les trois Markdown sources. Les pièces jointes du projet et l’application V9 ne sont pas remplacées automatiquement.
+
+## Version 1.0 — 29/11/2026 — complément bolus, grossesse et Tandem
+- Ancien périmètre : CIQ 7.7 seul détaillé. Nouveau : distinguer 7.8.1 (LPPR déjà mentionnée dans CIQ3, fonctions mobiles rapportées) et IQ+ (dossiers HAS 8256/8257, disponibilité non confirmée). Sources et réserves dans la partie 4 du référentiel.
+- Bolus : création de 08_BOLUS_ET_CORRECTIONS.md ; distinguer correction à la demande et dose libre, maintenir les incertitudes CamAPS/YpsoPump.
+- Control-IQ : expliciter basal de référence et plafond automatique distinct ; complément optimisation.
+- Grossesse : synchronisation du statut IQ+ ; ne pas extrapoler les indications.
+- Sources externes reprises des audits conversationnels, non revérifiées en ligne lors de cette synchronisation. Les quatre sources originales sont conservées ; V10 non compilée.
