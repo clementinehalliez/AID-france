@@ -11,10 +11,6 @@ for key,name,body in zip(keys+['optimisation','veille'],names+['Optimisation cli
     for i,(title,content) in enumerate([('Périmètre et version',chunks[0])]+[(chunks[j+1],chunks[j+2]) for j in range(1,len(chunks),3)]):
         sections.append(dict(id=f'{key}-{i}',title=title,html=md(content),text=content))
     pages.append(dict(id=key,name=name,sections=sections))
-for key,name,filename in [('grossesse','Grossesse et AID','07_GROSSESSE_ET_AID.md'),('bolus','Bolus et corrections','08_BOLUS_ET_CORRECTIONS.md')]:
-    body=(root/'data'/filename).read_text()
-    chunks=re.split(r'^## (.+)$',body,flags=re.M)
-    pages.append(dict(id=key,name=name,sections=[dict(id=f'{key}-{i}',title=t,html=md(c),text=c) for i,(t,c) in enumerate([('Périmètre et validation',chunks[0])]+list(zip(chunks[1::2],chunks[2::2])))]))
 pages.append(dict(id='liberty',name='CamAPS FX · Liberty',sections=[]))
 # Fiches synthétiques transcrites des PNG ; référentiels conservés séparément.
 for key,body in re.findall(r'^# (\w+)\n(.*?)(?=^# \w+\n|\Z)',(root/'data/fiches.md').read_text(),re.M|re.S):
@@ -44,4 +40,15 @@ base=next(s for s in cam['sections'] if s['group']=='sources')
 line=next(l for l in base['text'].splitlines() if l.startswith('- C1 :'))
 ls=next(s for s in lib['sections'] if s['group']=='sources')
 ls['displayHtml']=md(re.sub(r'`[^`]+\.(?:pdf|pptx|md)`','',line+'\n'+ls['text'],flags=re.I))
+def splitdoc(f):
+    c=re.split(r'^## (.+)$',(root/'data'/f).read_text(),flags=re.M);return list(zip(c[1::2],c[2::2]))
+def entry(i,t,c,f):return dict(id=i,title=t,text=c,html=md(c),source=f)
+bf='08_BOLUS_ET_CORRECTIONS.md';gf='07_GROSSESSE_ET_AID.md';b=splitdoc(bf);g=splitdoc(gf)
+c=re.split(r'^### (.+)$',g[3][1],flags=re.M);gm=dict(zip(c[1::2],c[2::2]))
+for k,i,n in [('op5',2,'Omnipod 5'),('780g',3,'MiniMed 780G'),('ciq',4,'Control-IQ'),('camaps',5,'CamAPS FX hybride'),('liberty',6,'CamAPS Liberty')]:
+    p=next(x for x in pages if x['id']==k);gt=next(v for t,v in gm.items() if t.startswith(n));pp=next(v for t,v in g if t.startswith('9. '));row=next((l for l in pp.splitlines() if l.startswith('| '+{'op5':'OP5','780g':'780G','ciq':'CIQ','camaps':'CamAPS','liberty':'Liberty'}[k]+' |')),'');gt+='\n\n### Post-partum\n'+(row.split('|')[2].strip() if row else 'Pas de stratégie spécifique validée.')+'\n\n[Objectifs, études et recommandations communes](#grossesse) · Voir les sources et réserves dans la rubrique transversale.'
+    p['quick'] += [entry(k+'-bolus','Bolus et corrections — calculs détaillés',b[i-1][1],bf),entry(k+'-grossesse','Grossesse et post-partum',gt,gf)]
+links='\n'.join('- ['+next(x['name'] for x in pages if x['id']==k)+'](#'+k+'/'+k+'-grossesse)' for k in ['op5','780g','ciq','camaps','liberty'])
+pages.append(dict(id='grossesse',name='Grossesse et AID',sections=[entry('grossesse-liens','Fiches par système',links,gf)]+[entry('grossesse-'+str(i),t,c,gf) for i,(t,c) in enumerate(g) if not t.startswith(('4. ','10. '))]))
+pages.append(dict(id='bolus',name='Comparatif des bolus',sections=[entry('bolus-'+str(i),t,c,bf) for i,(t,c) in enumerate(b) if t.startswith(('1. ','7. ','8. '))]))
 (root/'data/index.json').write_text(json.dumps(pages,ensure_ascii=False))

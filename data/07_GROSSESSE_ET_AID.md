@@ -1,6 +1,6 @@
 # 07 — Grossesse et administration automatisée d’insuline (AID)
 
-Version 1.1 provisoire — 29 novembre 2026. France. DT1 préexistant. Document professionnel, destiné au projet et à la future V10. Ne constitue pas un protocole hospitalier validé. Les références externes sont reprises des audits précédents ; elles n’ont pas toutes été relues lors de cette rédaction. Les notices internes CamAPS, Omnipod, Tandem et 780G Simplera ont été contrôlées directement.
+Version 1.0 provisoire — 29 novembre 2026. France. DT1 préexistant. Document professionnel, destiné au projet et à la future V10. Ne constitue pas un protocole hospitalier validé. Les références externes sont reprises des audits précédents ; elles n’ont pas toutes été relues lors de cette rédaction. Les notices internes CamAPS, Omnipod, Tandem et 780G Simplera ont été contrôlées directement.
 
 ## 1. Objectifs glycémiques
 
@@ -25,7 +25,7 @@ Source : ADA 2026 [G1]. Distinguer objectifs cliniques et cibles algorithmiques.
 | CamAPS FX hybride | Indiqué | 0,80 g/L | AiDAPT |
 | MiniMed 780G | Extension CE rapportée juillet 2025 ; notice applicable à confirmer | 1,00 g/L | CRISTAL |
 | Control-IQ 7.7 | Ancienne notice : population non évaluée | Sommeil 1,125–1,20 g/L (plage, non cible réglable) | CIRCUIT, versions 7.4.3/7.6 |
-| Control-IQ+ | Extension CE rapportée juin 2026 ; dossiers HAS 8256/8257 à l’ordre du jour du 17/11/2026 ; disponibilité et LPPR non confirmées | Vérifier notice propre | Ne pas extrapoler automatiquement les versions |
+| Control-IQ+ | Extension CE rapportée juin 2026 ; disponibilité France à confirmer | Vérifier notice propre | Ne pas extrapoler automatiquement les versions |
 | Omnipod 5 | Notice : ne pas utiliser SmartAdjust chez la femme enceinte | 1,10 g/L | Observations limitées |
 | CamAPS Liberty | Non recommandé pendant grossesse/préconception selon audit précédent | Non pertinent | Données insuffisantes |
 
@@ -157,16 +157,3 @@ Sources externes identifiées dans les audits précédents (liens à recontrôle
 ## 12. Validation restante
 
 Notice 780G révisée et configurations capteurs grossesse ; notice Control-IQ+ et disponibilité/LPPR France ; statut Liberty exact ; validation des chiffres et liens externes ; protocole local accouchement/corticoïdes ; aucune règle universelle de réinitialisation. Les réglages experts ne bénéficient pas individuellement du niveau de preuve des essais randomisés. Ce document est une synthèse de travail, non une nouvelle validation bibliographique exhaustive. Reporter les corrections confirmées dans REFERENTIEL_AID_FRANCE.md et 06_VEILLE_ET_MISES_A_JOUR.md lors de la synchronisation. V10 non compilée.
-
-## 15. Complément réglementaire Tandem
-### Actualisation France — 29/11/2026 (audit réglementaire antérieur, à reconfirmer avant diffusion)
-
-| Version | Situation française |
-|---|---|
-| Control-IQ 7.6 / 7.7 | Inscription LPPR documentée dans CIQ3 |
-| Control-IQ 7.8.1 | Inscription LPPR selon arrêté du 28/09/2026 ; bolus depuis smartphone et consultation des données via application compatible ; déploiement effectif à vérifier |
-| Control-IQ+ | Dossiers CNEDiMTS 8256 (Dexcom G7) et 8257 (Libre 3 Plus), ordre du jour du 17/11/2026 ; avis, LPPR et commercialisation non confirmés lors de l’audit précédent |
-
-Sources à contrôler avant diffusion : [arrêté](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054953296), [avis HAS 7.8.1](https://www.has-sante.fr/upload/docs/evamed/CNEDIMTS-8134_CONTROL%20IQ_28%20avril%202026_8134_avis.pdf), [ordre du jour CNEDiMTS](https://www.has-sante.fr/upload/docs/application/pdf/2026-11/dir2/odj_cnedimts_2026_11_17_bo.pdf). Un ordre du jour ne démontre ni avis favorable ni remboursement. Control-IQ+ : extension CE grossesse rapportée en juin 2026 ; ne pas extrapoler à 7.7/7.8.1. Basal temporaire en boucle et bolus prolongé jusqu’à 8 h décrits pour IQ+ dans les sources étrangères, non transposables à 7.7. Voir 08_BOLUS_ET_CORRECTIONS.md.
-
-CIRCUIT ne valide pas individuellement les fonctions propres à IQ+. Pour les corrections et bolus, voir 08_BOLUS_ET_CORRECTIONS.md ; ne pas contourner les protections SmartGuard.

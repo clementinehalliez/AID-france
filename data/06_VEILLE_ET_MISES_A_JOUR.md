@@ -57,3 +57,36 @@ SmartGuard / MiniMed 780G : ajout du **Safe Meal Bolus** (réduction prédictive
 - Control-IQ : expliciter basal de référence et plafond automatique distinct ; complément optimisation.
 - Grossesse : synchronisation du statut IQ+ ; ne pas extrapoler les indications.
 - Sources externes reprises des audits conversationnels, non revérifiées en ligne lors de cette synchronisation. Les quatre sources originales sont conservées ; V10 non compilée.
+
+
+## Version 1.1 — 29/11/2026 — synchronisation collection 01–13
+
+| Ancienne information | Nouvelle information | Source / statut | Fichiers et fiches |
+|---|---|---|---|
+| Poids grossesse sans fréquence | CamAPS 4 semaines guides, 2–4 semaines selon formation ; CIQ réévaluation 1–2 semaines proposée, non fabricant | Guides mylife et PMC12075183 ; fréquence CIQ proposition clinique | 07 ; 08–09 |
+| Post-partum poids/DQT succinct | Actualiser poids CamAPS et poids/DQT CIQ dès que possible ; profil distinct ; pas de formule DQT universelle | mylife UK p.37, PMC12075183 | 07 ; 09 |
+| Injection externe sans délai | Consensus 2–4 h hors AID avec relais basal fiable ; délais fabricants non vérifiés | Phillip tableau 12, PDF relu | 05,08 ; 11 à actualiser |
+| Cétones sans seuils | Repères 0,6/1,5/3 ; protocole local et symptômes prioritaires | NHS et protocoles britanniques ; pas de protocole français universel validé | 05 ; 11 |
+| Activité générale | Repères glucose/glucides et surveillance conditionnels | Moser tableaux 2–3, PDF relu | 05 ; 10 |
+| SmartBolus résumé | IOB repas/correction, tendance, seuil et correction inverse détaillés | Notice française pp.276–277,287–288 relue | 08 ; 01,05 |
+| Bolus tardifs et repas complexes | Renvois et synthèse par dispositif | Consensus P, référentiel ; autres notices non réauditées | 08,05 ; 13 |
+| Paramètres initiaux dispersés | Tableau poids/DQT/basal/DIA | Synthèse interne, pas de validation nouvelle des mécanismes | Référentiel ; 01–05 |
+
+### Correspondance collection visuelle / documents
+| Fiche | Sections |
+|---|---|
+| 01 SmartAdjust | Référentiel partie 2, 08 §2 |
+| 02 SmartGuard | Partie 3, 08 §3 |
+| 03 Control-IQ | Partie 4, 08 §4 |
+| 04 CamAPS FX | Partie 5, 08 §5 |
+| 05 Comparatif | Partie 1 et complément transversal |
+| 06 Liberty | Partie 5 §13, OPT-17, 08 §6 |
+| 07 Grossesse choix | 07 indications/essais |
+| 08 Grossesse optimisation | 07 réglages |
+| 09 Péri-partum | 07 accouchement/post-partum |
+| 10 Activité | OPT-09 |
+| 11 Hyperglycémie | OPT-05, sécurité |
+| 12 Profils | OPT-01–17 |
+| 13 Repas | OPT-03/04/12, 08 |
+
+Restent ouverts : délais fabricants après injection externe ; DQT CamAPS en cours d’usage ; fréquence optimale CIQ ; statut français Liberty/IQ+ ; dose libre CamAPS ; support CamAPS prébolus spécifique ; mécanismes propriétaires. Les fiches 08–09 doivent distinguer fréquence proposée et documentée ; fiche 11 à compléter avec recommandation de consensus, sans délai universel. Fiches et application non modifiées lors de cette synchronisation. Les 79 synthèses V9 sont conservées sans audit individuel. Copies à remplacer manuellement dans le projet.

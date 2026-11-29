@@ -1,6 +1,6 @@
 # Référentiel AID France — compilation des cinq référentiels
 
-Compilation du 27 novembre 2026, révision ciblée du 29 novembre 2026 (v1.2 provisoire). Les versions et statuts de validation propres à chaque document sont conservés. Les références abrégées sont locales à chaque partie. Les noms des cinq fichiers d’origine cités dans le texte renvoient désormais aux parties correspondantes de cette compilation. Les manuels et publications originaux restent prioritaires. Cette fusion ne constitue pas un nouvel audit scientifique.
+Compilation du 27 novembre 2026, révision ciblée du 29 novembre 2026 (v1.3 provisoire). Les versions et statuts de validation propres à chaque document sont conservés. Les références abrégées sont locales à chaque partie. Les noms des cinq fichiers d’origine cités dans le texte renvoient désormais aux parties correspondantes de cette compilation. Les manuels et publications originaux restent prioritaires. Cette fusion ne constitue pas un nouvel audit scientifique.
 
 ## Sommaire
 
@@ -535,3 +535,16 @@ Historique : ajout § 13 et complément comparatif le 27/11/2026, après validat
 
 ### Complément transversal V10
 Voir 08_BOLUS_ET_CORRECTIONS.md pour les bolus libres, corrections à la demande et restrictions par système. Voir 07_GROSSESSE_ET_AID.md pour la grossesse. Les nouvelles informations externes restent à reconfirmer avant diffusion.
+
+
+## Complément transversal v1.3 — paramètres renseignés et adaptation
+
+| Paramètre | OP5 | 780G | CIQ 7.7 | CamAPS FX hybride |
+|---|---|---|---|---|
+| Poids renseigné pour le modèle | Non | Non | Oui | Oui |
+| DQT initiale saisie directement | Non : estimation par basal | Non : historique réel | Oui | Oui |
+| Doses réelles | Adaptation au changement de Pod | Historique adaptatif | Limites automatiques notamment | Modèle adaptatif |
+| Basal programmé, modulation habituelle en boucle établie | Non | Non | Oui : référence permanente du profil actif | Non |
+| Durée programmable, effet direct sur automatisation | Non | Corrections ; effet direct sur auto basal non établi | Non : 5 h imposées | Non |
+
+Synthèse des parties 2–5, sans nouvel audit exhaustif. Les effets indirects via les doses, les conditions d’initialisation et les modes dégradés restent décrits dans les parties individuelles. Ne pas extrapoler à Liberty ou IQ+. Voir 07 pour poids/DQT pendant la grossesse et 08 pour IOB et calculateurs.

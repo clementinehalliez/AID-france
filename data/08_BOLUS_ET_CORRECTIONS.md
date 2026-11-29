@@ -1,5 +1,5 @@
 # 08 — Bolus et corrections en AID
-Version 1.0 provisoire — 29/11/2026. France. Synthèse des audits précédents et du référentiel interne ; références externes non revérifiées lors de cette synchronisation. Ne pas confondre possibilité technique et recommandation clinique.
+Version 1.1 provisoire — 29/11/2026. France. Synthèse des audits précédents et du référentiel interne ; références externes non revérifiées lors de cette synchronisation. Ne pas confondre possibilité technique et recommandation clinique.
 
 ## 1. Comparatif en mode automatisé
 | Fonction | OP5 | 780G | CIQ 7.7 | CamAPS FX/YpsoPump | Liberty |
@@ -13,6 +13,14 @@ Version 1.0 provisoire — 29/11/2026. France. Synthèse des audits précédents
 
 ## 2. Omnipod 5
 SmartBolus utilise ratio, sensibilité, cible, seuil, IOB et durée d’action programmée ; correction inverse selon réglage. Bolus libre possible en automatique, dans les limites de sécurité et du bolus maximal ; ne pas considérer la dose libre comme une correction validée par le calculateur. Chemin rapporté : Accueil > Bolus > Bolus total > unités > confirmation > démarrage (libellés à vérifier selon version). Bolus prolongé réservé au manuel. Les bolus délivrés contribuent à l’IOB et à la DQT, donc potentiellement à l’adaptation lors du changement de Pod ; effet propre de l’absence de déclaration de glucides non démontré. Source : guide français, chapitre 16 ; référentiel partie 2.
+
+### Détail SmartBolus — guide français pp. 276–277, 287–288 relu
+- Repas : glucides réels / ratio I/G, avec éventuelle correction calculée à partir du glucose actuel, de la cible et de la sensibilité ; correction seulement si glucose strictement supérieur au seuil. Le calcul final tient compte des sécurités, de l’IOB et, si glucose capteur sélectionné, de sa tendance.
+- Correction hors repas : glucose réel sans glucides ; composante théorique (glucose − cible)/facteur si seuil franchi, puis ajustements IOB et tendance. Formule pédagogique, pas formule propriétaire complète.
+- IOB : IOB repas soustraite uniquement des corrections ; IOB de correction soustraite des composantes repas et correction selon les règles du calculateur. Déduction seulement si glucose actuel connu ; l’algorithme calcule aussi une IOB à partir du basal. DIA programmable utilisée pour IOB des bolus précédents.
+- Tendance capteur : jusqu’à +30 % ou −100 % par rapport à la suggestion avec glucose seul, selon hausse/baisse rapide (formulation fabricant p.276). Réduction possible même si correction inverse désactivée. Correction inverse activée : réduit la composante repas si glucose sous cible. Pas de suggestion si glucose inférieur au minimum pour les calculs. Arrondis bolus vers le bas et IOB vers le haut, à 0,05 U.
+- Dose libre : saisie directe en U, ne pas présumer une déduction automatique de l’IOB sur cette dose ; respecter limites et ne pas contourner les sécurités. Bolus prolongé uniquement en manuel, 30 min–8 h selon référentiel.
+
 
 ## 3. MiniMed 780G
 Correction hors repas possible sans glucides, via bolus SmartGuard. Dose non librement modifiable. Pas de correction recommandée si glucose <1,20 g/L, correction nulle après IOB ou Auto basal jugé suffisant. Ne pas saisir de faux glucides pour imposer une dose. Safe Meal Bolus peut réduire le bolus jusqu’à zéro ; distinguer bolus calculé et délivré. Autocorrections distinctes possibles toutes les 5 min selon conditions ; cible 1,20 g/L ; inhibées sous cible temporaire. AIT agit sur calcul des corrections ; sensibilité manuelle non directement utilisée en SmartGuard. Source : SG2 pp.196–202, SG1 pp.151–156 ; référentiel partie 3.
@@ -32,6 +40,19 @@ Bolus Assistant disponible en Auto mode. Glucose capteur non intégré par défa
 ## 6. Liberty
 Guide français rapporté : bolus repas facultatif, correction manuelle possible, éviter bolus tardifs ; prébolus 10–15 min si choisi, dose potentiellement inférieure à celle du mode hybride, à individualiser. Ne pas associer Boost et correction manuelle simultanément. En Auto mode OFF, reprendre les bolus habituels. Saisie libre en unités non confirmée. Ne pas extrapoler à la grossesse. [Guide fabricant](https://a.storyblok.com/f/287658439214273/x/7981a07917/brochure_conseils_patient_bro_liberty_patient_fr-fr_v01_vf.pdf) à reconfirmer.
 
+### Synthèse pratique des demandes utilisateur (référentiel interne, pas de nouvel audit exhaustif des autres notices)
+| Système | Repas | Correction sans glucides | Dose libre / prolongée en boucle |
+|---|---|---|---|
+| 780G | Glucides réels, ratio, glucose/IOB et Safe Meal Bolus ; comparer proposé/délivré | Glucose réel si demandé, dose proposée seulement ; IOB et AIT | Non / non |
+| CIQ 7.7 | Glucides/ratio, éventuelle correction par facteur, IOB selon calculateur | Cible imposée 1,10, facteur et IOB | Oui / 2 h |
+| CamAPS FX | Glucides/ratio ; glucose capteur sélectionnable ; IOB déduite de la correction et non du repas | Glucose réel, facteur/cible du calculateur, IOB | Libre non confirmé / non ; absorption lente distincte |
+| Liberty | Facultatif (guide rapporté) | Possible selon guide rapporté | Libre non confirmé / prolongé non documenté |
+
+**Repas oubliés/tardifs.** Consensus [Phillip et al., tableau 12](https://doi.org/10.1210/endrev/bnac022) : prébolus habituel 10–20 min si approprié ; envisager demi-bolus à 30–60 min après début du repas puis correction proposée seule au-delà de 60 min. Individualiser selon glucose, tendance, IOB et repas ; pas de fraction standard imposée avant 30 min, pas de rattrapage complet systématique. Non transposable automatiquement à Liberty. Voir OPT-12.
+
+**Repas complexes.** Voir OPT-04 (et non OPT-03 seul) : anticiper selon profil, reconnaître l’absorption tardive des repas gras/protéinés ; CIQ 7.7 prolongé ≤2 h si pertinent ; CamAPS FX repas à absorption lente, différent d’une dose prolongée prédéterminée ; OP5/780G pas de prolongé en boucle. Pas de supplément universel en pourcentage ; si repas fractionné, adapter aux glucides réellement consommés et vérifier IOB avant tout complément.
+
+
 ## 7. Sécurité et limites
 Correction demandée ≠ bolus libre ≠ autocorrection. Ne pas contourner une proposition nulle sans analyse de l’IOB et de la tendance. En hyperglycémie persistante, vérifier perfusion, glycémie capillaire et cétones ; injection de secours selon protocole si défaut suspecté, tenir compte de l’insuline externe inconnue de l’algorithme. Voir 05_OPTIMISATION_CLINIQUE.md et 07_GROSSESSE_ET_AID.md. Les formules propriétaires complètes, certains chemins de menus et les restrictions de versions restent à vérifier.
 
@@ -40,3 +61,5 @@ Correction demandée ≠ bolus libre ≠ autocorrection. Ne pas contourner une p
 - [Control-IQ+ : optimisation](https://pmc.ncbi.nlm.nih.gov/articles/PMC13071255/).
 - [SmartGuard Bolus, documentation américaine](https://www.minimed.com/en-us/support/product-support/780g/smartguard-bolus) : complément, ne remplace pas notice française.
 - Manuels français originaux du projet et références locales du référentiel.
+
+Sécurité v1.1 : après injection de secours externe, voir OPT-05 : consensus international 2–4 h hors automatisation sous insulinothérapie basale fiable, délai non universel et reprise conditionnée par notice, insuline résiduelle et évolution clinique.

@@ -20,7 +20,7 @@
 | Paramètre | Plage et incrément | Algorithme | Calculateur |
 |---|---|---|---|
 | Glucose cible | 1,10–1,50 g/L ; pas 0,10 ; 8 segments | Direct | Direct |
-| Corriger si supérieur à | De la cible jusqu’à 2,00 g/L ; pas 0,10 observé ; notice 0,01 ; 8 segments | Indirect possible | Direct |
+| Corriger si supérieur à | De la cible jusqu’à 2,00 g/L ; pas discordant : 0,01 ou 0,10 ; 8 segments | Indirect possible | Direct |
 | Ratio I/G | 1–150 g/U ; pas 0,1 ; 8 segments | Indirect possible | Direct |
 | Sensibilité | 0,01–4 g/L/U ; pas 0,01 ; 8 segments | Indirect possible | Direct |
 | Durée d’action | 2–6 h ; pas 30 min ; défaut 4 h | Indirect possible | Direct |
@@ -306,7 +306,7 @@ Les détails dépliables précisent les effets cliniques et les incertitudes.
 | Paramètre | Omnipod 5 | MiniMed 780G | Control-IQ | CamAPS FX |
 |---|---|---|---|---|
 | Cible algorithmique | 0,10 g/L | 0,10 g/L | Fixe | Pas français non confirmé |
-| Seuil de correction | 0,10 observé ; notice 0,01 | Non réglable en boucle | Non réglable en boucle | Pas de seuil indépendant |
+| Seuil de correction | Discordance 0,01 / 0,10 | Non réglable en boucle | Non réglable en boucle | Pas de seuil indépendant |
 | Ratio I/G | 0,1 g/U | 0,1 ou 1 g/U | 0,1 sous 10 ; reste ND | ND |
 | Sensibilité | 0,01 g/L/U | 0,01 g/L/U | 0,01 g/L/U | ND |
 | Durée d’action | 30 min | 15 min | 1 min hors boucle | ND |
