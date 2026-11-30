@@ -1,11 +1,11 @@
 # 08 — Bolus et corrections en AID
-Version 1.1 provisoire — 29/11/2026. France. Synthèse des audits précédents et du référentiel interne ; références externes non revérifiées lors de cette synchronisation. Ne pas confondre possibilité technique et recommandation clinique.
+Version 1.2 provisoire — 30/11/2026. France. Synthèse des audits précédents et du référentiel interne ; références externes non revérifiées lors de cette synchronisation. Ne pas confondre possibilité technique et recommandation clinique.
 
 ## 1. Comparatif en mode automatisé
 | Fonction | OP5 | 780G | CIQ 7.7 | CamAPS FX/YpsoPump | Liberty |
 |---|---|---|---|---|---|
 | Bolus repas | Oui | Oui | Oui | Oui | Facultatif |
-| Correction à la demande sans glucides | Oui | Oui | Oui | Oui | Oui, guide rapporté |
+| Correction à la demande sans glucides | Oui | Oui | Oui | Oui | Oui, guide français vérifié |
 | Dose libre en U | Oui | Non | Oui | Non confirmé | Non confirmé |
 | Bolus prolongé | Non | Non | 2 h | Non | Non |
 | Autocorrection distincte du basal | Non | Oui | Oui | Non | Non documentée |
@@ -38,7 +38,7 @@ Le basal horaire du profil actif est la référence de modulation (suspension, r
 Bolus Assistant disponible en Auto mode. Glucose capteur non intégré par défaut au calcul repas ; sélection possible. Correction : renseigner glucose réel, laisser glucides vides, calculer et confirmer. IOB déduite de la correction et non de la composante repas. Durée programmable 2–8 h propre au calculateur, distincte du modèle adaptatif. Incrément YpsoPump 0,10 U. Suggestion maximale réglable 0,5–30 U, non assimilable à une limite matérielle. Pas de bolus prolongé/mixte dans l’assistant ; repas à absorption lente distinct. Saisie libre et modification directe de la dose proposée non confirmées pour interface française. Source : manuel français pp.51–53, 64–67 ; référentiel partie 5.
 
 ## 6. Liberty
-Guide français rapporté : bolus repas facultatif, correction manuelle possible, éviter bolus tardifs ; prébolus 10–15 min si choisi, dose potentiellement inférieure à celle du mode hybride, à individualiser. Ne pas associer Boost et correction manuelle simultanément. En Auto mode OFF, reprendre les bolus habituels. Saisie libre en unités non confirmée. Ne pas extrapoler à la grossesse. [Guide fabricant](https://a.storyblok.com/f/287658439214273/x/7981a07917/brochure_conseils_patient_bro_liberty_patient_fr-fr_v01_vf.pdf) à reconfirmer.
+Guide français vérifié le 30/11 : bolus repas facultatif, correction manuelle possible, éviter bolus tardifs ; prébolus 10–15 min si choisi, dose potentiellement inférieure à celle du mode hybride, à individualiser. Ne pas associer Boost et correction manuelle simultanément. En Auto mode OFF, reprendre les bolus habituels. Saisie libre en unités non confirmée. Ne pas extrapoler à la grossesse. [Guide fabricant](https://a.storyblok.com/f/287658439214273/x/7981a07917/brochure_conseils_patient_bro_liberty_patient_fr-fr_v01_vf.pdf) consulté le 30/11/2026.
 
 ### Synthèse pratique des demandes utilisateur (référentiel interne, pas de nouvel audit exhaustif des autres notices)
 | Système | Repas | Correction sans glucides | Dose libre / prolongée en boucle |
@@ -46,7 +46,7 @@ Guide français rapporté : bolus repas facultatif, correction manuelle possible
 | 780G | Glucides réels, ratio, glucose/IOB et Safe Meal Bolus ; comparer proposé/délivré | Glucose réel si demandé, dose proposée seulement ; IOB et AIT | Non / non |
 | CIQ 7.7 | Glucides/ratio, éventuelle correction par facteur, IOB selon calculateur | Cible imposée 1,10, facteur et IOB | Oui / 2 h |
 | CamAPS FX | Glucides/ratio ; glucose capteur sélectionnable ; IOB déduite de la correction et non du repas | Glucose réel, facteur/cible du calculateur, IOB | Libre non confirmé / non ; absorption lente distincte |
-| Liberty | Facultatif (guide rapporté) | Possible selon guide rapporté | Libre non confirmé / prolongé non documenté |
+| Liberty | Facultatif (guide français) | Possible selon guide français | Libre non confirmé / prolongé non documenté |
 
 **Repas oubliés/tardifs.** Consensus [Phillip et al., tableau 12](https://doi.org/10.1210/endrev/bnac022) : prébolus habituel 10–20 min si approprié ; envisager demi-bolus à 30–60 min après début du repas puis correction proposée seule au-delà de 60 min. Individualiser selon glucose, tendance, IOB et repas ; pas de fraction standard imposée avant 30 min, pas de rattrapage complet systématique. Non transposable automatiquement à Liberty. Voir OPT-12.
 
@@ -63,3 +63,7 @@ Correction demandée ≠ bolus libre ≠ autocorrection. Ne pas contourner une p
 - Manuels français originaux du projet et références locales du référentiel.
 
 Sécurité v1.1 : après injection de secours externe, voir OPT-05 : consensus international 2–4 h hors automatisation sous insulinothérapie basale fiable, délai non universel et reprise conditionnée par notice, insuline résiduelle et évolution clinique.
+
+
+### Complément Liberty — guide français vérifié
+Guide de bon usage français mylife : bolus repas facultatif, si choisi 10–15 min avant repas, dose éventuellement réduite et individualisée ; éviter les bolus tardifs. Corrections manuelles possibles ; ne pas associer simultanément Boost et correction manuelle. Repas à absorption lente facultatif ; signaler le traitement des hypoglycémies. Dose libre en U non établie. Source : https://a.storyblok.com/f/287658439214273/x/7981a07917/brochure_conseils_patient_bro_liberty_patient_fr-fr_v01_vf.pdf .

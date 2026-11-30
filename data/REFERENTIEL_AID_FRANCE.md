@@ -1,6 +1,6 @@
 # Référentiel AID France — compilation des cinq référentiels
 
-Compilation du 27 novembre 2026, révision ciblée du 29 novembre 2026 (v1.3 provisoire). Les versions et statuts de validation propres à chaque document sont conservés. Les références abrégées sont locales à chaque partie. Les noms des cinq fichiers d’origine cités dans le texte renvoient désormais aux parties correspondantes de cette compilation. Les manuels et publications originaux restent prioritaires. Cette fusion ne constitue pas un nouvel audit scientifique.
+Compilation du 27 novembre 2026, révision ciblée du 29 novembre 2026 (v1.4 provisoire). Les versions et statuts de validation propres à chaque document sont conservés. Les références abrégées sont locales à chaque partie. Les noms des cinq fichiers d’origine cités dans le texte renvoient désormais aux parties correspondantes de cette compilation. Les manuels et publications originaux restent prioritaires. Cette fusion ne constitue pas un nouvel audit scientifique.
 
 ## Sommaire
 
@@ -115,12 +115,12 @@ Synthèse des quatre fiches relues, avec contrôles textuels ciblés des manuels
 |---|---|---|
 | Annonce des glucides et bolus repas | Requis en routine | Non requis en Auto mode actif |
 | Cible personnalisée et horaire | Levier direct | Levier direct hérité de CamAPS FX |
-| Boost / Ease-off | Disponibles | Disponibilité rapportée par documentation fabricant dédiée ; à reconfirmer sur version utilisée |
+| Boost / Ease-off | Disponibles | Confirmés par le guide français ; vérifier version utilisée |
 | Ratio, sensibilité, durée programmable | Calculateur | Calculateur si bolus utilisateur ; pas de levier direct |
 | Basal programmé | Manuel/secours | Manuel/secours |
 | Auto mode désactivé | Bolus repas nécessaires | Bolus repas nécessaires ; Liberty sans effet |
 
-Source primaire : manuel C1 pp. 68–69 ; pour les réglages communs, partie 5 §§ 4–7. Ne pas extrapoler les stratégies de bolus oublié des systèmes hybrides à Liberty. Disponibilité française à confirmer.
+Source primaire : manuel C1 pp. 68–69 ; pour les réglages communs, partie 5 §§ 4–7. Ne pas extrapoler les stratégies de bolus oublié des systèmes hybrides à Liberty. Guide de bon usage disponible sur le site français du fabricant ; disponibilité individuelle et remboursement spécifique à confirmer.
 
 ---
 
@@ -485,7 +485,10 @@ IOB affichée : bolus repas/correction, pas administration basale algorithmique 
 Menu principal > Ajouter un repas > quantité > repas/collation, traitement hypo ou absorption lente > Continuer > Confirmer (C1 p. 54). Ce n’est pas un bolus immédiat. Traitement hypo : pas de couverture insulinique spécifique des glucides déclarés. Absorption lente : couverture progressive des glucides restants sur 3–4 h en fonction de la hausse du glucose, Auto mode nécessaire. Éviter la double déclaration des mêmes glucides. Ne pas remplacer systématiquement le bolus prandial par Ajouter un repas (C3).
 
 ## 7. Boost et Ease-off
-Boost intensifie la réponse en conservant la cible personnalisée et les protections hypoglycémiques ; programmable 0–12 h (C1 pp. 44–46). Ease-off relève légèrement la cible interne et utilise des paramètres plus prudents ; programmable 0–24 h (pp. 47–50). Démarrage immédiat ou planifié : accueil > Boost/Ease-off > durée > Suivant > Confirmer ou Plus tard. Surveiller le glucose. Usage >9 h : avertissement fabricant sur risque accru de temps hors cible. Ease-off 60–90 min avant effort (C1) ; consensus C2 préconise 1–2 h avant activité avec baisse attendue. Boost en besoins accrus temporaires après vérification de l’administration et absence de cétose ; ne traite pas une défaillance de perfusion.
+
+Manuel RevAU pp.44–50 : Boost conserve la cible personnalisée et les protections ; Ease-off relève légèrement la cible interne et rend les paramètres plus prudents. Au-delà de 9 h, risque de TBR >4 % sous 0,70 g/L (0,63 en grossesse) avec Boost ; risque de TAR >1,80 g/L dépassant 30 % avec Ease-off (formulation fabricant). Ce ne sont pas des durées maximales. Usage récurrent : examiner la cible et la routine ; une activité habituelle peut déjà être prise en compte par l’algorithme. Fonction Blocage : désactiver avant activation des modes. Les coefficients précis restent à confirmer.
+
+Boost intensifie la réponse en conservant la cible personnalisée et les protections hypoglycémiques ; programmable 0–12 h (C1 pp. 44–46). Ease-off relève légèrement la cible interne et utilise des paramètres plus prudents ; programmable 0–24 h (pp. 47–50). Démarrage immédiat ou planifié : accueil > Boost/Ease-off > durée > Suivant > Confirmer ou Plus tard. Surveiller le glucose. Usage >9 h : voir avertissements détaillés ci-dessous. Ease-off 60–90 min avant effort (C1) ; consensus C2 préconise 1–2 h avant activité avec baisse attendue. Boost en besoins accrus temporaires après vérification de l’administration et absence de cétose ; ne traite pas une défaillance de perfusion.
 
 ## 8. Modes dégradés
 Auto mode en attente si MCG indisponible, communication pompe interrompue, administration suspendue ou Bluetooth désactivé ; retour au basal préprogrammé après environ 30 min. En cas d’arrêt/erreur smartphone, retour au profil dans les 30 min. Reprise de l’Auto mode lorsque la condition bloquante est résolue si Auto mode reste demandé. C1 pp. 14–15. Vérifier la cause via icône i. Aucun débit de secours ne doit être supposé sûr sans vérifier le profil pompe.
@@ -508,7 +511,9 @@ Le manuel RevAU p. 68 décrit CamAPS Liberty (boucle complète), p. 75 distingue
 Horizon prédictif exact, rythme de calcul applicable à la version actuelle, coefficients Boost/Ease-off, formule des plafonds, incréments exacts de cible, mécanisme de réinitialisation/conservation après changement de téléphone ou pompe : non validés ici. Supports PPT du projet et manuel matériel YpsoPump non audités exhaustivement. Les recommandations d’optimisation sont des leviers à examiner, non des prescriptions automatiques. C1 et C3 ne constituent pas une validation indépendante ; C2 apporte corroboration pour IOB, durée et exercice.
 
 
-## 13. CamAPS Liberty — complément technique (27/11/2026)
+## 13. CamAPS Liberty — complément technique (actualisé 30/11/2026)
+
+Guide de bon usage français mylife : bolus repas facultatif, si choisi 10–15 min avant repas, dose éventuellement réduite et individualisée ; éviter les bolus tardifs. Corrections manuelles possibles ; ne pas associer simultanément Boost et correction manuelle. Repas à absorption lente facultatif ; signaler le traitement des hypoglycémies. Dose libre en U non établie. Source : https://a.storyblok.com/f/287658439214273/x/7981a07917/brochure_conseils_patient_bro_liberty_patient_fr-fr_v01_vf.pdf .
 
 ### Sources et statut
 - L1 [FABRICANT, vérifié directement] C1, RevAU du 06/07/2026, pp. 68–69 : fonctionnement, activation, restrictions et disponibilité dépendante du pays et de la pompe.
@@ -522,7 +527,7 @@ Horizon prédictif exact, rythme de calcul applicable à la version actuelle, co
 Socle MPC adaptatif CamAPS : glucose, doses administrées, besoins appris et variations horaires (§§ 2–4). [L2, à reconfirmer] réponse accélérée aux fluctuations rapides ; phase initiale potentiellement prudente. Aucune formule, seuil de détection de repas, estimation des glucides ou bolus prandial automatique distinct publié identifié. Ne pas affirmer une détection explicite du repas. Cible personnalisée et horaire : leviers directs hérités du socle ; Boost/Ease-off : voir § 7, disponibilité Liberty rapportée par L2. Ratio, facteur de correction, cible bolus et durée programmable 2–8 h : calculateur de bolus, sans effet direct sur l'administration automatique ; effets indirects éventuels via doses réelles. Basal programmé : manuel/secours, pas un levier direct Liberty. Aucun coefficient ou délai d'adaptation propre à Liberty établi.
 
 ### Pratique clinique
-- Repas : pas d'annonce systématique ni de bolus prandial nécessaire en Auto mode Liberty. Bolus préprandial ponctuel possible selon L2 (à reconfirmer), à individualiser si excursions reproductibles. Ne pas rattraper empiriquement et tardivement une hyperglycémie : risque de cumul avec l'insuline automatisée.
+- Repas : pas d'annonce systématique ni de bolus prandial nécessaire en Auto mode Liberty. Bolus préprandial ponctuel possible selon L2, à individualiser si excursions reproductibles. Ne pas rattraper empiriquement et tardivement une hyperglycémie : risque de cumul avec l'insuline automatisée.
 - Hypoglycémie : Ajouter un repas > Traitement contre l'hypoglycémie, fonction du socle (§ 6) ; pas de couverture spécifique des glucides déclarés. Vérifier disponibilité sur version Liberty utilisée.
 - Activité : Ease-off 60–90 min avant baisse attendue, jusqu'à 24 h, selon règles du socle. Besoins accrus : Boost après vérification de la perfusion, jamais en substitution du traitement d'un défaut ou d'une cétose.
 - Auto mode indisponible : vérifier mode réel et apport basal de secours ; reprendre les bolus habituels en boucle ouverte, sans double couverture ni cumul.
@@ -548,3 +553,10 @@ Voir 08_BOLUS_ET_CORRECTIONS.md pour les bolus libres, corrections à la demande
 | Durée programmable, effet direct sur automatisation | Non | Corrections ; effet direct sur auto basal non établi | Non : 5 h imposées | Non |
 
 Synthèse des parties 2–5, sans nouvel audit exhaustif. Les effets indirects via les doses, les conditions d’initialisation et les modes dégradés restent décrits dans les parties individuelles. Ne pas extrapoler à Liberty ou IQ+. Voir 07 pour poids/DQT pendant la grossesse et 08 pour IOB et calculateurs.
+
+
+## Actualisation réglementaire et technique du 30/11/2026
+
+- OP5 : pas de seuil de correction de 0,10 g/L confirmé à nouveau par la clinicienne le 30/11 ; conserver divergence avec notice et version inconnue.
+- France : arrêté du 6 août 2026 inscrit également Libre 3 Plus pour CamAPS FX hybride : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054658872 . Le JO du 27 novembre annonce une modification CamAPS FX et une modification Dexcom G7 : https://www.legifrance.gouv.fr/jorf/jo/2026/11/27/0277 . Texte intégral, prise d’effet et disponibilité à vérifier avant de publier une compatibilité G7.
+- Les annonces 780G 5.3A, critères LPPR par capteur, grossesse et Control-IQ+ restent à contrôler sur les textes intégraux avant modification des tableaux réglementaires.

@@ -1,6 +1,6 @@
 # 07 — Grossesse et administration automatisée d’insuline (AID)
 
-Version 1.0 provisoire — 29 novembre 2026. France. DT1 préexistant. Document professionnel, destiné au projet et à la future V10. Ne constitue pas un protocole hospitalier validé. Les références externes sont reprises des audits précédents ; elles n’ont pas toutes été relues lors de cette rédaction. Les notices internes CamAPS, Omnipod, Tandem et 780G Simplera ont été contrôlées directement.
+Version 1.1 provisoire — 30 novembre 2026. France. DT1 préexistant. Document professionnel, destiné au projet et à la future V10. Ne constitue pas un protocole hospitalier validé. Les références externes sont reprises des audits précédents ; elles n’ont pas toutes été relues lors de cette rédaction. Les notices internes CamAPS, Omnipod, Tandem et 780G Simplera ont été contrôlées directement.
 
 ## 1. Objectifs glycémiques
 
@@ -27,7 +27,7 @@ Source : ADA 2026 [G1]. Distinguer objectifs cliniques et cibles algorithmiques.
 | Control-IQ 7.7 | Ancienne notice : population non évaluée | Sommeil 1,125–1,20 g/L (plage, non cible réglable) | CIRCUIT, versions 7.4.3/7.6 |
 | Control-IQ+ | Extension CE rapportée juin 2026 ; disponibilité France à confirmer | Vérifier notice propre | Ne pas extrapoler automatiquement les versions |
 | Omnipod 5 | Notice : ne pas utiliser SmartAdjust chez la femme enceinte | 1,10 g/L | Observations limitées |
-| CamAPS Liberty | Non recommandé pendant grossesse/préconception selon audit précédent | Non pertinent | Données insuffisantes |
+| CamAPS Liberty | Non recommandé pendant grossesse selon notice ; discuter transition préconceptionnelle | Non pertinent | Données insuffisantes |
 
 Les extensions CE sont reprises de l’audit précédent, à confirmer sur les notices actuelles et configurations exactes avant prescription. La notice 780G Simplera du projet indique encore que la sécurité n’a pas été étudiée chez les femmes enceintes. La notice Control-IQ 7.7 indique que cette population n’a pas été évaluée. Ne pas confondre marquage CE, disponibilité commerciale, indication de chaque capteur et remboursement LPPR. Aucun remboursement spécifique à la grossesse n’est établi ici.
 
@@ -123,7 +123,7 @@ Préparer les réglages avant naissance. Chute rapide des besoins après délivr
 
 CIQ : repères experts de basal environ 2/3 du préconceptionnel ou moitié de fin de grossesse si historique indisponible, à individualiser. OP5 : aucune durée standard validée de passage manuel (publications divergentes : 2, 3 ou ≥5 Pods) ; ne pas prescrire une durée fixe. Réinitialisation nécessite nouveau Pod et reprogrammation selon audit de notice p.145 ; contrôler la notice applicable avant manipulation.
 
-Allaitement : surveiller évolution des besoins, notamment montée laiteuse ; pas de collation systématique à chaque tétée si profils satisfaisants. Adapter selon tendance et insuline active. AiDAPT extension [G9] : TIR conventionnel à six mois 72 vs 54 %, différence ajustée +15 points, 57 participantes ; données reprises de l’audit.
+Allaitement : surveiller évolution des besoins, notamment montée laiteuse ; pas de collation systématique à chaque tétée si profils satisfaisants. Adapter selon tendance et insuline active. AiDAPT extension [G9] : TIR conventionnel à six mois 72 vs 54 %, différence ajustée +15 points, 57 participantes ; IC95 % 7–22 points ; TBR 2,4 vs 2,6 %. Publication contrôlée : https://pmc.ncbi.nlm.nih.gov/articles/PMC7617783/ .
 
 ## 10. Infographies à intégrer (spécifications, pas encore rendues)
 
@@ -157,3 +157,7 @@ Sources externes identifiées dans les audits précédents (liens à recontrôle
 ## 12. Validation restante
 
 Notice 780G révisée et configurations capteurs grossesse ; notice Control-IQ+ et disponibilité/LPPR France ; statut Liberty exact ; validation des chiffres et liens externes ; protocole local accouchement/corticoïdes ; aucune règle universelle de réinitialisation. Les réglages experts ne bénéficient pas individuellement du niveau de preuve des essais randomisés. Ce document est une synthèse de travail, non une nouvelle validation bibliographique exhaustive. Reporter les corrections confirmées dans REFERENTIEL_AID_FRANCE.md et 06_VEILLE_ET_MISES_A_JOUR.md lors de la synchronisation. V10 non compilée.
+
+
+### Complément péripartum contrôlé le 30/11/2026
+CIRCUIT (analyse préspecifiée, PMID 42201836) : 39/44 (89 %) ont maintenu la boucle durant les 24 h précédant la naissance. Insuline IV : 2 % vs 45 %. TIR grossesse chez les utilisatrices en boucle : 79,6 vs 64,8 %, différence ajustée +13,2 points (IC95 % 5,2–21,2). Première semaine : TBR <0,70 de 1,7 vs 3,2 %, différence ajustée −1,8 point (IC95 % −2,7 à −0,9). Aucune acidocétose rapportée dans cette analyse. Ne pas généraliser à toutes les situations obstétricales. Source : https://pubmed.ncbi.nlm.nih.gov/42201836/ . Le TIR post-partum détaillé et les trois essais principaux restent à contrôler dans les tableaux originaux avant publication.

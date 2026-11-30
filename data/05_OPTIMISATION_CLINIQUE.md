@@ -1,5 +1,5 @@
 # Optimisation clinique AID — France
-Version 1.3 provisoire — 29/11/2026. Aide à la décision pour professionnels. Périmètre : OP5, 780G, Control-IQ 7.7, CamAPS FX hybride ; complément Liberty OPT-17. Les conseils de bolus repas des systèmes hybrides ne s’appliquent pas systématiquement à Liberty. Ne pas extrapoler aux versions ultérieures. Les propositions de réglage sont conditionnelles, non des prescriptions automatiques.
+Version 1.4 provisoire — 30/11/2026. Aide à la décision pour professionnels. Périmètre : OP5, 780G, Control-IQ 7.7, CamAPS FX hybride ; complément Liberty OPT-17. Les conseils de bolus repas des systèmes hybrides ne s’appliquent pas systématiquement à Liberty. Ne pas extrapoler aux versions ultérieures. Les propositions de réglage sont conditionnelles, non des prescriptions automatiques.
 
 ## 0. Lecture initiale et sécurité
 - Vérifier version, capteur, insuline compatible, temps en automatisé, interruptions, perfusion, concordance capillaire si doute, contexte (activité, maladie, médicaments, repas).
@@ -81,7 +81,7 @@ Statut provisoire : lecture ciblée des consensus et des fiches, pas de nouvel a
 Complément du 27/11/2026 : OPT-17 ajouté ; source primaire RevAU pp. 68–69 et référentiel partie 5 § 13. Les orientations sont des déductions cliniques, non des recommandations comparatives validées.
 
 
-## 5. Annexes cliniques par système — 79 synthèses V9
+## 5. Annexes cliniques par système — 79 synthèses — révision ciblée V13
 
 Reprise du document de travail V9, à lire avec les sections 0–4 qui priment en cas de divergence. Validation bibliographique individuelle non exhaustive ; propositions conditionnelles, non prescriptions. Les références OPT renvoient aux sections transversales du présent document.
 
@@ -96,6 +96,8 @@ Reprise du document de travail V9, à lire avec les sections 0–4 qui priment e
 - **Précautions :** Ne pas intensifier en présence d’hypoglycémies concomitantes.
 - **Réévaluation :** Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique.
 
+**Complément clinique 30/11/2026 :** Si cible déjà 1,10 g/L, analyser DQT, changements de Pod, mode limité, plafond et bolus du dîner ; ne pas augmenter le basal maximal manuel.
+
 Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-02 — Hyperglycémie à jeun / phénomène de l'aube
@@ -107,6 +109,8 @@ Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Évaluer aussi le risque hypoglycémique diurne.
 - **Réévaluation :** Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies.
 
+**Complément clinique 30/11/2026 :** Si cible minimale, analyser heure de hausse et délivrance réelle.
+
 Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-03 — Hyperglycémie postprandiale précoce
@@ -117,6 +121,8 @@ Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.
 - **Réévaluation :** Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires.
 
+**Complément clinique 30/11/2026 :** Examiner correction inverse, IOB et ajustement de tendance SmartBolus.
+
 Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-04 — Hyperglycémie postprandiale tardive
@@ -126,6 +132,8 @@ Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Analyser la couverture initiale du repas et individualiser la stratégie prandiale ; le bolus prolongé n’est disponible qu’en mode manuel.
 - **Précautions :** Éviter un supplément tardif empirique : risque de cumul.
 - **Réévaluation :** Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires.
+
+**Complément clinique 30/11/2026 :** Pas de bolus prolongé en automatisé.
 
 Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -138,6 +146,8 @@ Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.
 - **Réévaluation :** Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation.
 
+**Complément clinique 30/11/2026 :** Si défaut de perfusion, l’IOB affichée peut surestimer l’insuline effectivement absorbée. Après injection externe, envisager selon consensus 2–4 h hors automatisation avec apport basal fiable ; délai non universel, selon notice et protocole. Voir section 0.
+
 Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-06 — Hypoglycémie nocturne
@@ -149,6 +159,8 @@ Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Priorité à la prévention des hypoglycémies.
 - **Réévaluation :** Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes.
 
+**Complément clinique 30/11/2026 :** Confirmer au lecteur si suspicion d’artefact ou discordance clinique ; distinguer bolus du dîner, correction tardive et délivrance automatique.
+
 Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-07 — Hypoglycémie postprandiale
@@ -158,6 +170,8 @@ Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Augmenter g/U si excès prandial démontré.
 - **Précautions :** Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.
 - **Réévaluation :** Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires.
+
+**Complément clinique 30/11/2026 :** Distinguer hypoglycémie précoce par bolus excessif et hypoglycémie après pic par cumul ; ne modifier le ratio que si excès prandial établi.
 
 Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -169,6 +183,8 @@ Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas assimiler IOB et insuline réellement active après injection externe.
 - **Réévaluation :** Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive.
 
+**Complément clinique 30/11/2026 :** Analyser sensibilité et durée d’action du calculateur, distinctes du contrôle automatique.
+
 Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-09 — Activité physique
@@ -178,6 +194,8 @@ Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Activer Activité (1,50 g/L) 1–2 h avant si baisse attendue.
 - **Précautions :** Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.
 - **Réévaluation :** Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées.
+
+**Complément clinique 30/11/2026 :** Activité : cible 1,50 g/L ; cible du calculateur inchangée.
 
 Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -189,6 +207,8 @@ Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.
 - **Réévaluation :** Comparer CV, TIR, TBR et fréquence du mécanisme dominant.
 
+**Complément clinique 30/11/2026 :** Prioriser TBR, puis analyser resucrages, bolus, corrections répétées, interruptions et CV (repère adulte ≤36 %).
+
 Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-11 — Bolus manuels sans déclaration de glucides
@@ -198,6 +218,8 @@ Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** L’effet propre de l’absence de glucides sur l’apprentissage n’est pas établi. Favoriser annonce correcte et calculateur.
 - **Précautions :** Ne pas saisir de faux glucides pour forcer une correction.
 - **Réévaluation :** Comparer doses réellement administrées, excursions et recours au calculateur.
+
+**Complément clinique 30/11/2026 :** Dose libre possible ; les doses délivrées contribuent à la DQT et à l’IOB, sans effet propre démontré de l’absence de glucides.
 
 Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -210,6 +232,8 @@ Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas administrer rétroactivement un bolus complet sans analyse.
 - **Réévaluation :** Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul.
 
+**Complément clinique 30/11/2026 :** Examiner IOB et tendance SmartBolus avant rattrapage.
+
 Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-13 — Corrections manuelles excessives
@@ -219,6 +243,8 @@ Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Revoir sensibilité et durée d’action si correction utilisateur excessive.
 - **Précautions :** Éviter cumul et faux glucides.
 - **Réévaluation :** Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires.
+
+**Complément clinique 30/11/2026 :** Distinguer correction calculée excessive et corrections répétées par le patient ; analyser IOB et délai d’action avant changement des réglages.
 
 Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -231,6 +257,8 @@ Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.
 - **Réévaluation :** Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins.
 
+**Complément clinique 30/11/2026 :** Anticiper la diminution des besoins à la fin de la corticothérapie ; surveillance rapprochée et désintensification individualisée. Si hyperglycémie persistante, voir OPT-05.
+
 Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-15 — Suspicion d'adaptation inadéquate
@@ -242,6 +270,8 @@ Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas réinitialiser sans indication fabricant et plan sécurisé.
 - **Réévaluation :** Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel.
 
+**Complément clinique 30/11/2026 :** Analyser DQT, changements de Pod et délivrance automatique.
+
 Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-16 — Sorties fréquentes / mode dégradé
@@ -251,6 +281,8 @@ Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Suivre la procédure du manuel de la version et vérifier les réglages de secours.
 - **Précautions :** Ne pas intensifier les réglages pour résoudre une perte de connectivité.
 - **Réévaluation :** Comparer fréquence, durée et motifs des interruptions après résolution de la cause.
+
+**Complément clinique 30/11/2026 :** Mode limité après 20 min sans données ; minimum basal adaptatif/basal manuel, exception de suspension préalable. Voir référentiel partie 2.
 
 Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -265,6 +297,8 @@ Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas intensifier en présence d’hypoglycémies concomitantes.
 - **Réévaluation :** Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique.
 
+**Complément clinique 30/11/2026 :** Distinguer Auto basal et autocorrections ; AIT agit sur corrections, effet direct sur Auto basal non démontré.
+
 Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-02 — Hyperglycémie à jeun / phénomène de l'aube
@@ -275,6 +309,8 @@ Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.
 - **Précautions :** Évaluer aussi le risque hypoglycémique diurne.
 - **Réévaluation :** Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies.
+
+**Complément clinique 30/11/2026 :** Analyser Auto basal et autocorrections séparément.
 
 Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -287,6 +323,8 @@ Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.
 - **Réévaluation :** Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires.
 
+**Complément clinique 30/11/2026 :** Comparer dose proposée et dose délivrée après Safe Meal Bolus.
+
 Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-04 — Hyperglycémie postprandiale tardive
@@ -297,6 +335,8 @@ Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.
 - **Précautions :** Éviter un supplément tardif empirique : risque de cumul.
 - **Réévaluation :** Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires.
+
+**Complément clinique 30/11/2026 :** Pas de bolus carré ou duo en SmartGuard.
 
 Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -309,6 +349,8 @@ Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.
 - **Réévaluation :** Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation.
 
+**Complément clinique 30/11/2026 :** Si défaut de perfusion, l’IOB affichée peut surestimer l’insuline effectivement absorbée. Après injection externe, envisager selon consensus 2–4 h hors automatisation avec apport basal fiable ; délai non universel, selon notice et protocole. Voir section 0.
+
 Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-06 — Hypoglycémie nocturne
@@ -319,6 +361,8 @@ Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.
 - **Précautions :** Priorité à la prévention des hypoglycémies.
 - **Réévaluation :** Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes.
+
+**Complément clinique 30/11/2026 :** Confirmer au lecteur si suspicion d’artefact ou discordance clinique ; distinguer bolus du dîner, correction tardive et délivrance automatique.
 
 Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -331,6 +375,8 @@ Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.
 - **Réévaluation :** Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires.
 
+**Complément clinique 30/11/2026 :** Distinguer hypoglycémie précoce par bolus excessif et hypoglycémie après pic par cumul ; ne modifier le ratio que si excès prandial établi. Comparer dose proposée et délivrée après ajustement prédictif.
+
 Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-08 — Hypoglycémie après correction
@@ -341,6 +387,8 @@ Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.
 - **Précautions :** Ne pas assimiler IOB et insuline réellement active après injection externe.
 - **Réévaluation :** Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive.
+
+**Complément clinique 30/11/2026 :** Analyser AIT et origine utilisateur ou automatique des corrections.
 
 Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -353,6 +401,8 @@ Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.
 - **Réévaluation :** Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées.
 
+**Complément clinique 30/11/2026 :** Objectif temporaire 1,50 g/L ; autocorrections désactivées ; si baisse attendue.
+
 Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-10 — Variabilité importante
@@ -362,6 +412,8 @@ Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Corriger le mécanisme dominant avant de modifier plusieurs paramètres.
 - **Précautions :** Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.
 - **Réévaluation :** Comparer CV, TIR, TBR et fréquence du mécanisme dominant.
+
+**Complément clinique 30/11/2026 :** Prioriser TBR, puis analyser resucrages, bolus, corrections répétées, interruptions et CV (repère adulte ≤36 %).
 
 Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -374,6 +426,8 @@ Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Éviter le cumul de corrections ; vérifier la perfusion si hyperglycémie persistante.
 - **Réévaluation :** Comparer doses réellement administrées, excursions et recours au calculateur.
 
+**Complément clinique 30/11/2026 :** Correction sans glucides possible, dose libre non disponible en SmartGuard selon référentiel ; respecter la proposition.
+
 Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-12 — Bolus oublié ou tardif
@@ -384,6 +438,8 @@ Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ne pas appliquer automatiquement une dose complète tardive.
 - **Précautions :** Ne pas administrer rétroactivement un bolus complet sans analyse.
 - **Réévaluation :** Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul.
+
+**Complément clinique 30/11/2026 :** Respecter sécurités prédictives et dose proposée.
 
 Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -396,6 +452,8 @@ Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Éviter cumul et faux glucides.
 - **Réévaluation :** Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires.
 
+**Complément clinique 30/11/2026 :** Distinguer correction calculée excessive et corrections répétées par le patient ; analyser IOB et délai d’action avant changement des réglages.
+
 Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-14 — Besoins rapidement évolutifs (maladie, corticoïdes, etc.)
@@ -406,6 +464,8 @@ Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel, basal maximal manuel et sensibilité manuelle : pas de levier direct du basal automatique.
 - **Précautions :** Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.
 - **Réévaluation :** Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins.
+
+**Complément clinique 30/11/2026 :** Anticiper la diminution des besoins à la fin de la corticothérapie ; surveillance rapprochée et désintensification individualisée. Si hyperglycémie persistante, voir OPT-05.
 
 Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -418,6 +478,8 @@ Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas réinitialiser sans indication fabricant et plan sécurisé.
 - **Réévaluation :** Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel.
 
+**Complément clinique 30/11/2026 :** Analyser Auto basal, autocorrections, historique et temps SmartGuard.
+
 Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-16 — Sorties fréquentes / mode dégradé
@@ -427,6 +489,8 @@ Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Suivre la procédure du manuel de la version et vérifier les réglages de secours.
 - **Précautions :** Ne pas intensifier les réglages pour résoudre une perte de connectivité.
 - **Réévaluation :** Comparer fréquence, durée et motifs des interruptions après résolution de la cause.
+
+**Complément clinique 30/11/2026 :** Distinguer maintien temporaire dans SmartGuard et sortie ; suivre liste de vérification et notice de la configuration.
 
 Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -441,6 +505,8 @@ Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas intensifier en présence d’hypoglycémies concomitantes.
 - **Réévaluation :** Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique.
 
+**Complément clinique 30/11/2026 :** Analyser profil basal, facteur de correction et mode Sommeil.
+
 Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-02 — Hyperglycémie à jeun / phénomène de l'aube
@@ -451,6 +517,8 @@ Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.
 - **Précautions :** Évaluer aussi le risque hypoglycémique diurne.
 - **Réévaluation :** Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies.
+
+**Complément clinique 30/11/2026 :** Analyser segment horaire du profil et délivrance.
 
 Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -463,6 +531,8 @@ Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.
 - **Réévaluation :** Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires.
 
+**Complément clinique 30/11/2026 :** Distinguer bolus initial et réponse automatisée.
+
 Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-04 — Hyperglycémie postprandiale tardive
@@ -473,6 +543,8 @@ Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.
 - **Précautions :** Éviter un supplément tardif empirique : risque de cumul.
 - **Réévaluation :** Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires.
+
+**Complément clinique 30/11/2026 :** Bolus prolongé possible jusqu’à 2 h en 7.7.
 
 Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -485,6 +557,8 @@ Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.
 - **Réévaluation :** Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation.
 
+**Complément clinique 30/11/2026 :** Si défaut de perfusion, l’IOB affichée peut surestimer l’insuline effectivement absorbée. Après injection externe, envisager selon consensus 2–4 h hors automatisation avec apport basal fiable ; délai non universel, selon notice et protocole. Voir section 0.
+
 Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-06 — Hypoglycémie nocturne
@@ -495,6 +569,8 @@ Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.
 - **Précautions :** Priorité à la prévention des hypoglycémies.
 - **Réévaluation :** Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes.
+
+**Complément clinique 30/11/2026 :** Confirmer au lecteur si suspicion d’artefact ou discordance clinique ; distinguer bolus du dîner, correction tardive et délivrance automatique.
 
 Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -507,6 +583,8 @@ Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.
 - **Réévaluation :** Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires.
 
+**Complément clinique 30/11/2026 :** Distinguer hypoglycémie précoce par bolus excessif et hypoglycémie après pic par cumul ; ne modifier le ratio que si excès prandial établi.
+
 Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-08 — Hypoglycémie après correction
@@ -517,6 +595,8 @@ Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.
 - **Précautions :** Ne pas assimiler IOB et insuline réellement active après injection externe.
 - **Réévaluation :** Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive.
+
+**Complément clinique 30/11/2026 :** Le facteur de correction intervient aussi dans l’automatisation.
 
 Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -529,6 +609,8 @@ Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.
 - **Réévaluation :** Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées.
 
+**Complément clinique 30/11/2026 :** Mode Exercice : autocorrections possibles.
+
 Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-10 — Variabilité importante
@@ -538,6 +620,8 @@ Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Corriger le mécanisme dominant avant de modifier plusieurs paramètres.
 - **Précautions :** Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.
 - **Réévaluation :** Comparer CV, TIR, TBR et fréquence du mécanisme dominant.
+
+**Complément clinique 30/11/2026 :** Prioriser TBR, puis analyser resucrages, bolus, corrections répétées, interruptions et CV (repère adulte ≤36 %).
 
 Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -550,6 +634,8 @@ Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas saisir de faux glucides pour forcer une correction.
 - **Réévaluation :** Comparer doses réellement administrées, excursions et recours au calculateur.
 
+**Complément clinique 30/11/2026 :** Dose libre et modification de la proposition possibles ; ne pas assimiler à adaptation SmartAdjust.
+
 Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-12 — Bolus oublié ou tardif
@@ -560,6 +646,8 @@ Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ne pas appliquer automatiquement une dose complète tardive.
 - **Précautions :** Ne pas administrer rétroactivement un bolus complet sans analyse.
 - **Réévaluation :** Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul.
+
+**Complément clinique 30/11/2026 :** Examiner autocorrections et basal supplémentaire déjà délivrés.
 
 Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -572,6 +660,8 @@ Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Éviter cumul et faux glucides.
 - **Réévaluation :** Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires.
 
+**Complément clinique 30/11/2026 :** Distinguer correction calculée excessive et corrections répétées par le patient ; analyser IOB et délai d’action avant changement des réglages.
+
 Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-14 — Besoins rapidement évolutifs (maladie, corticoïdes, etc.)
@@ -582,6 +672,8 @@ Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Durée d’action et cible imposées en boucle ; limite basale manuelle non pertinente pour intensifier le basal automatique.
 - **Précautions :** Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.
 - **Réévaluation :** Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins.
+
+**Complément clinique 30/11/2026 :** Anticiper la diminution des besoins à la fin de la corticothérapie ; surveillance rapprochée et désintensification individualisée. Si hyperglycémie persistante, voir OPT-05.
 
 Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -594,6 +686,8 @@ Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas réinitialiser sans indication fabricant et plan sécurisé.
 - **Réévaluation :** Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel.
 
+**Complément clinique 30/11/2026 :** Comparer basal programmé et délivré, facteur de correction et DQT ; pas de remplacement par un basal adaptatif de type OP5.
+
 Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-16 — Sorties fréquentes / mode dégradé
@@ -603,6 +697,8 @@ Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Suivre la procédure du manuel de la version et vérifier les réglages de secours.
 - **Précautions :** Ne pas intensifier les réglages pour résoudre une perte de connectivité.
 - **Réévaluation :** Comparer fréquence, durée et motifs des interruptions après résolution de la cause.
+
+**Complément clinique 30/11/2026 :** Après 20 min sans CGM : basal du profil plafonné à 3 U/h ; reprise au retour des données. Voir référentiel partie 4.
 
 Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -617,6 +713,8 @@ Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas intensifier en présence d’hypoglycémies concomitantes.
 - **Réévaluation :** Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique.
 
+**Complément clinique 30/11/2026 :** Distinguer cible pérenne et Boost ponctuel.
+
 Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-02 — Hyperglycémie à jeun / phénomène de l'aube
@@ -627,6 +725,8 @@ Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel et durée programmable : pas de levier direct de l’automatisation.
 - **Précautions :** Évaluer aussi le risque hypoglycémique diurne.
 - **Réévaluation :** Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies.
+
+**Complément clinique 30/11/2026 :** Examiner cible horaire et besoin récurrent.
 
 Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -639,6 +739,8 @@ Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Prébolus 10–20 min si adapté ; éviter si hypoglycémie imminente.
 - **Réévaluation :** Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires.
 
+**Complément clinique 30/11/2026 :** Vérifier ratio et calcul prandial distinct de correction.
+
 Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-04 — Hyperglycémie postprandiale tardive
@@ -649,6 +751,8 @@ Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel et durée programmable : pas de levier direct de l’automatisation.
 - **Précautions :** Éviter un supplément tardif empirique : risque de cumul.
 - **Réévaluation :** Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires.
+
+**Complément clinique 30/11/2026 :** Déclaration de repas à absorption lente, distincte du bolus prolongé.
 
 Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -661,6 +765,8 @@ Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.
 - **Réévaluation :** Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation.
 
+**Complément clinique 30/11/2026 :** Si défaut de perfusion, l’IOB affichée peut surestimer l’insuline effectivement absorbée. Après injection externe, envisager selon consensus 2–4 h hors automatisation avec apport basal fiable ; délai non universel, selon notice et protocole. Voir section 0.
+
 Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-06 — Hypoglycémie nocturne
@@ -671,6 +777,8 @@ Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel et durée programmable : pas de levier direct de l’automatisation.
 - **Précautions :** Priorité à la prévention des hypoglycémies.
 - **Réévaluation :** Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes.
+
+**Complément clinique 30/11/2026 :** Confirmer au lecteur si suspicion d’artefact ou discordance clinique ; distinguer bolus du dîner, correction tardive et délivrance automatique.
 
 Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -683,6 +791,8 @@ Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas relever systématiquement la cible pour compenser un ratio inadéquat.
 - **Réévaluation :** Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires.
 
+**Complément clinique 30/11/2026 :** Distinguer hypoglycémie précoce par bolus excessif et hypoglycémie après pic par cumul ; ne modifier le ratio que si excès prandial établi. IOB non déduite de la composante prandiale.
+
 Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-08 — Hypoglycémie après correction
@@ -693,6 +803,8 @@ Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel et durée programmable : pas de levier direct de l’automatisation.
 - **Précautions :** Ne pas assimiler IOB et insuline réellement active après injection externe.
 - **Réévaluation :** Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive.
+
+**Complément clinique 30/11/2026 :** Sensibilité, cible du calculateur et durée d’action influencent la correction utilisateur.
 
 Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -705,6 +817,8 @@ Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.
 - **Réévaluation :** Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées.
 
+**Complément clinique 30/11/2026 :** Ease-off 60–90 min avant baisse attendue ; si usage récurrent examiner cible et routine.
+
 Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-10 — Variabilité importante
@@ -714,6 +828,8 @@ Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Corriger le mécanisme dominant avant de modifier plusieurs paramètres.
 - **Précautions :** Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.
 - **Réévaluation :** Comparer CV, TIR, TBR et fréquence du mécanisme dominant.
+
+**Complément clinique 30/11/2026 :** Prioriser TBR, puis analyser resucrages, bolus, corrections répétées, interruptions et CV (repère adulte ≤36 %).
 
 Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -726,6 +842,8 @@ Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas saisir de faux glucides pour forcer une correction.
 - **Réévaluation :** Comparer doses réellement administrées, excursions et recours au calculateur.
 
+**Complément clinique 30/11/2026 :** Correction sans glucides possible ; dose libre non établie ; IOB déduite de correction et non du repas.
+
 Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-12 — Bolus oublié ou tardif
@@ -736,6 +854,8 @@ Source : OPT-11 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ne pas appliquer automatiquement une dose complète tardive.
 - **Précautions :** Ne pas administrer rétroactivement un bolus complet sans analyse.
 - **Réévaluation :** Examiner fréquence des oublis, délai des bolus et hypoglycémies liées au cumul.
+
+**Complément clinique 30/11/2026 :** Risque de cumul : IOB non déduite de la composante prandiale.
 
 Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -748,6 +868,8 @@ Source : OPT-12 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Éviter cumul et faux glucides.
 - **Réévaluation :** Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires.
 
+**Complément clinique 30/11/2026 :** Distinguer correction calculée excessive et corrections répétées par le patient ; analyser IOB et délai d’action avant changement des réglages.
+
 Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-14 — Besoins rapidement évolutifs (maladie, corticoïdes, etc.)
@@ -758,6 +880,8 @@ Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Basal manuel et durée programmable : pas de levier direct de l’automatisation.
 - **Précautions :** Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.
 - **Réévaluation :** Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins.
+
+**Complément clinique 30/11/2026 :** Anticiper la diminution des besoins à la fin de la corticothérapie ; surveillance rapprochée et désintensification individualisée. Si hyperglycémie persistante, voir OPT-05.
 
 Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -770,6 +894,8 @@ Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas réinitialiser sans indication fabricant et plan sécurisé.
 - **Réévaluation :** Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel.
 
+**Complément clinique 30/11/2026 :** Examiner cible, délivrance, poids et utilisation Boost/Ease-off.
+
 Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-16 — Sorties fréquentes / mode dégradé
@@ -779,6 +905,8 @@ Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Suivre la procédure du manuel de la version et vérifier les réglages de secours.
 - **Précautions :** Ne pas intensifier les réglages pour résoudre une perte de connectivité.
 - **Réévaluation :** Comparer fréquence, durée et motifs des interruptions après résolution de la cause.
+
+**Complément clinique 30/11/2026 :** Auto en attente ou sécurité : basal programmé de secours selon notice ; vérifier pompe, capteur, Bluetooth et smartphone.
 
 Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -793,6 +921,8 @@ Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas intensifier en présence d’hypoglycémies concomitantes.
 - **Réévaluation :** Comparer les nuits similaires : TIR, TBR, glucose au coucher et délivrance automatique.
 
+**Complément clinique 30/11/2026 :** Examiner cible et interventions éventuelles, selon notice.
+
 Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-02 — Hyperglycémie à jeun / phénomène de l'aube
@@ -803,6 +933,8 @@ Source : OPT-01 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ratio et durée programmable : pas de levier direct pour intensifier Liberty.
 - **Précautions :** Évaluer aussi le risque hypoglycémique diurne.
 - **Réévaluation :** Comparer l’heure de début et l’amplitude de la hausse avant le réveil, ainsi que les hypoglycémies.
+
+**Complément clinique 30/11/2026 :** Examiner cible et délivrance nocturne.
 
 Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -815,6 +947,8 @@ Source : OPT-02 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Éviter les corrections tardives empiriques.
 - **Réévaluation :** Comparer les excursions précoces, les doses réellement délivrées et les hypoglycémies après des repas similaires.
 
+**Complément clinique 30/11/2026 :** Absence de bolus non fautive ; discuter bolus facultatif anticipé ou retour hybride.
+
 Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-04 — Hyperglycémie postprandiale tardive
@@ -825,6 +959,8 @@ Source : OPT-03 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ratio et durée programmable : pas de levier direct pour intensifier Liberty.
 - **Précautions :** Éviter un supplément tardif empirique : risque de cumul.
 - **Réévaluation :** Comparer la durée des excursions tardives et les hypoglycémies secondaires après des repas similaires.
+
+**Complément clinique 30/11/2026 :** Repas à absorption lente facultatif selon guide français.
 
 Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -837,6 +973,8 @@ Source : OPT-04 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Tenir compte de l’insuline injectée, inconnue de la boucle ; gérer la reprise selon le protocole sans interrompre l’apport basal nécessaire. Évaluation urgente si cétose importante, vomissements ou altération clinique.
 - **Réévaluation :** Contrôler rapidement glucose capillaire et cétonémie selon le protocole de secours ; escalade urgente si aggravation.
 
+**Complément clinique 30/11/2026 :** Si défaut de perfusion, l’IOB affichée peut surestimer l’insuline effectivement absorbée. Après injection externe, envisager selon consensus 2–4 h hors automatisation avec apport basal fiable ; délai non universel, selon notice et protocole. Voir section 0.
+
 Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-06 — Hypoglycémie nocturne
@@ -847,6 +985,8 @@ Source : OPT-05 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ratio et durée programmable : pas de levier direct pour intensifier Liberty.
 - **Précautions :** Priorité à la prévention des hypoglycémies.
 - **Réévaluation :** Contrôler rapidement la fréquence, la profondeur et la durée des hypoglycémies nocturnes.
+
+**Complément clinique 30/11/2026 :** Confirmer au lecteur si suspicion d’artefact ou discordance clinique ; distinguer bolus du dîner, correction tardive et délivrance automatique.
 
 Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -859,6 +999,8 @@ Source : OPT-06 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Éviter les corrections tardives empiriques.
 - **Réévaluation :** Contrôler le délai entre bolus et hypoglycémie, les resucrages et les excursions après repas similaires.
 
+**Complément clinique 30/11/2026 :** Distinguer hypoglycémie précoce par bolus excessif et hypoglycémie après pic par cumul ; ne modifier le ratio que si excès prandial établi. Analyser éventuel bolus facultatif et délivrance automatique.
+
 Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-08 — Hypoglycémie après correction
@@ -869,6 +1011,8 @@ Source : OPT-07 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ratio et durée programmable : pas de levier direct pour intensifier Liberty.
 - **Précautions :** Ne pas assimiler IOB et insuline réellement active après injection externe.
 - **Réévaluation :** Examiner dose, IOB et délai correction-hypoglycémie ; réévaluer rapidement si récidive.
+
+**Complément clinique 30/11/2026 :** Analyser interventions manuelles ; ne pas associer Boost et correction.
 
 Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -881,6 +1025,8 @@ Source : OPT-08 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Surveiller les hypoglycémies retardées ; ne pas relever systématiquement la cible si effort hyperglycémiant.
 - **Réévaluation :** Comparer les profils pendant et après des efforts similaires, y compris les hypoglycémies retardées.
 
+**Complément clinique 30/11/2026 :** Ease-off confirmé par guide français, 60–90 min avant effort avec baisse attendue.
+
 Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-10 — Variabilité importante
@@ -890,6 +1036,8 @@ Source : OPT-09 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Corriger le mécanisme dominant avant de modifier plusieurs paramètres.
 - **Précautions :** Hypoglycémie simple : adapter resucrage au contexte ; si trouble de conscience, pas de prise orale, glucagon/urgence selon situation.
 - **Réévaluation :** Comparer CV, TIR, TBR et fréquence du mécanisme dominant.
+
+**Complément clinique 30/11/2026 :** Prioriser TBR, puis analyser resucrages, bolus, corrections répétées, interruptions et CV (repère adulte ≤36 %).
 
 Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -902,6 +1050,8 @@ Source : OPT-10 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Éviter cumul et faux glucides.
 - **Réévaluation :** Comparer fréquence des corrections, doses cumulées et hypoglycémies secondaires.
 
+**Complément clinique 30/11/2026 :** Distinguer correction calculée excessive et corrections répétées par le patient ; analyser IOB et délai d’action avant changement des réglages. Les ratios ne concernent que les bolus facultatifs ; ne pas associer Boost et correction manuelle.
+
 Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-14 — Besoins rapidement évolutifs (maladie, corticoïdes, etc.)
@@ -912,6 +1062,8 @@ Source : OPT-13 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ratio et durée programmable : pas de levier direct pour intensifier Liberty.
 - **Précautions :** Plan de secours individualisé ; ne pas attendre une adaptation en cas de cétose.
 - **Réévaluation :** Surveiller étroitement glucose, besoins et cétones si indiqué ; anticiper la baisse des besoins.
+
+**Complément clinique 30/11/2026 :** Anticiper la diminution des besoins à la fin de la corticothérapie ; surveillance rapprochée et désintensification individualisée. Si hyperglycémie persistante, voir OPT-05. Boost/Ease-off confirmés ; respecter précautions du guide.
 
 Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -924,6 +1076,8 @@ Source : OPT-14 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Précautions :** Ne pas réinitialiser sans indication fabricant et plan sécurisé.
 - **Réévaluation :** Comparer besoins, doses délivrées, temps en boucle et résultats glycémiques sans supposer un délai universel.
 
+**Complément clinique 30/11/2026 :** Examiner temps Liberty, excursions et interventions utilisateur.
+
 Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
 #### OPT-16 — Sorties fréquentes / mode dégradé
@@ -933,6 +1087,8 @@ Source : OPT-15 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Ajustements prioritaires :** Suivre la procédure du manuel de la version et vérifier les réglages de secours.
 - **Précautions :** Ne pas intensifier les réglages pour résoudre une perte de connectivité.
 - **Réévaluation :** Comparer fréquence, durée et motifs des interruptions après résolution de la cause.
+
+**Complément clinique 30/11/2026 :** Distinguer Liberty OFF (hybride si Auto ON) et Auto OFF (bolus habituels). Délais spécifiques Liberty non établis.
 
 Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 
@@ -944,6 +1100,8 @@ Source : OPT-16 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du syst
 - **Limites du réglage :** Ratio et durée programmable : pas de levier direct pour intensifier Liberty.
 - **Précautions :** Si Auto mode OFF, reprendre les bolus habituels ; non recommandé avant 13 ans ou pendant la grossesse selon notice.
 - **Réévaluation :** Comparer TIR, TBR, excursions et charge thérapeutique dans le mode choisi.
+
+**Complément clinique 30/11/2026 :** Comparer TIR/TBR et charge thérapeutique en conditions réelles ; aucun seuil de retour hybride validé.
 
 Source : OPT-17 · 05_OPTIMISATION_CLINIQUE.md ; référentiel technique du système. Synthèse clinique provisoire. Révision rédactionnelle V9 : validation bibliographique individuelle non exhaustive.
 

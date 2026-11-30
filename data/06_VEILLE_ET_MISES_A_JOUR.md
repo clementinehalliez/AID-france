@@ -90,3 +90,13 @@ SmartGuard / MiniMed 780G : ajout du **Safe Meal Bolus** (réduction prédictive
 | 13 Repas | OPT-03/04/12, 08 |
 
 Restent ouverts : délais fabricants après injection externe ; DQT CamAPS en cours d’usage ; fréquence optimale CIQ ; statut français Liberty/IQ+ ; dose libre CamAPS ; support CamAPS prébolus spécifique ; mécanismes propriétaires. Les fiches 08–09 doivent distinguer fréquence proposée et documentée ; fiche 11 à compléter avec recommandation de consensus, sans délai universel. Fiches et application non modifiées lors de cette synchronisation. Les 79 synthèses V9 sont conservées sans audit individuel. Copies à remplacer manuellement dans le projet.
+
+
+## Version 1.2 — 30/11/2026 — révision documentaire ciblée
+
+- OP5 : confirmation clinique renouvelée du pas 0,10 g/L ; divergence notice préservée dans référentiel.
+- CamAPS : avertissements Boost/Ease-off vérifiés sur manuel RevAU pp.44–50 ; guide Liberty français vérifié : bolus facultatifs et non-association Boost/correction. Voir référentiel et 08.
+- Grossesse : résultats CIRCUIT péripartum (PMID 42201836) et AiDAPT extension (PMC7617783) contrôlés ; voir 07.
+- LPPR CamAPS : arrêté 06/08/2026 contrôlé ; JO 27/11 identifié, texte intégral et date d’effet à vérifier. Les autres évolutions réglementaires rapportées précédemment restent en attente de vérification intégrale.
+- OPT : 79 annexes comparées aux champs JSON V12 ; 0 écarts de contenu/titre détectés avant révision. Compléments rédactionnels et cliniques ajoutés, validation médicale requise. JSON de travail séparé, non intégré à l’application.
+- SVG/PNG : journal antérieur inspecté ; nouvelle synchronisation visuelle non réalisée dans cette révision.
