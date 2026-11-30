@@ -52,3 +52,7 @@ links='\n'.join('- ['+next(x['name'] for x in pages if x['id']==k)+'](#'+k+'/'+k
 pages.append(dict(id='grossesse',name='Grossesse et AID',sections=[entry('grossesse-liens','Fiches par système',links,gf)]+[entry('grossesse-'+str(i),t,c,gf) for i,(t,c) in enumerate(g) if not t.startswith(('4. ','10. '))]))
 pages.append(dict(id='bolus',name='Comparatif des bolus',sections=[entry('bolus-'+str(i),t,c,bf) for i,(t,c) in enumerate(b) if t.startswith(('1. ','7. ','8. '))]))
 (root/'data/index.json').write_text(json.dumps(pages,ensure_ascii=False))
+
+# Apply the editorial presentation after indexing the source corpus.
+import runpy
+runpy.run_path(str(root/"integrate.py"))

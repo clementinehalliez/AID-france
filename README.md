@@ -1,9 +1,7 @@
-# AID Référence France V12
+# AID Référence France — V13 (copie de travail)
 
-Depuis V8 : remplacer app.js, style.css, index.html, sw.js, README.md et tous les fichiers du dossier data. Conserver le workflow .github/workflows/pages.yml existant. Attendre la réussite de GitHub Actions puis actualiser le site.
+Déploiement prévu sur GitHub Pages : conserver l’arborescence complète, notamment `editorial/`, `data/`, `fiches_png/`, `build.py`, `integrate.py` et `.github/workflows/pages.yml`. Le workflow reconstruit l’index avec Mistune 3.1.3.
 
-V12 : 79 synthèses révisées, paramètres dépliables, incréments et effets séparés, schéma Safe Meal Bolus et exemple pédagogique, comparatif enrichi. Les données Liberty non vérifiées sont retirées de la fiche rapide. Corpus provisoire : validation médicale avant diffusion. Incréments discordants ou inconnus signalés. Chemins de menus et valeurs par défaut non exhaustifs.
+Corpus du 30/11/2026, validation médicale finale requise. Les 13 fiches PDF et les 26 PNG sont inclus. Les images et PDF sont mis en cache à leur consultation ; disponibilité hors connexion non garantie avant consultation.
 
-Tests : compilation Python, syntaxe JavaScript, intégrité des 79 entrées et des fichiers du cache. Pas de test sur téléphone ni de déploiement GitHub effectué ici.
-
-V12 : bibliothèque de 13 fiches PNG originales, PDF recto-verso, filtres, partage de liens et favicon simplifié. Les fichiers sont mis en cache à leur consultation. Les cinq Markdown actualisés sont inclus. Les synthèses rapides et paramètres V11 sont conservés : validation de cohérence encore nécessaire.
+Contrôles statiques effectués : reconstruction, syntaxe JavaScript, liens internes documentaires, présence des fichiers, identité des PNG avec la collection synchronisée, nombre de pages des PDF. Tests navigateur et validation scientifique exhaustive non acquis.
